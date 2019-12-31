@@ -6,7 +6,7 @@
 
    So a temperature of 0.4 with top_k of 20 will result in the AI considering only the top 20 words, then shifting probabilities to make the most likely (i.e. "stable") words even more likely to occur.
 
-   For an example on how temperature changes the AI: >https://pastebin.com/raw/Fygex32w
+   [Example of how temperature changes the AI](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Example-on-how-temperature-changes-the-AI).
 
 2) The values "generate_num" is the number of tokens the model produces after each action.
 "top_p" is kinda like top_k but instead of taking one of top N samples, it removes samples with probability less than some cut off value. 
