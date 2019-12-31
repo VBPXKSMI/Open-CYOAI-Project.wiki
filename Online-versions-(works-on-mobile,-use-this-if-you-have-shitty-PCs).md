@@ -12,7 +12,7 @@
 
 GitHub forks of [thadunge2](https://github.com/thadunge2/AIDungeon) and [CloverAnon](https://github.com/cloveranon/Clover-Edition), for use in the Colab. 
 
-[Evolution of the GitHub forks](https://github.com/Kornilov1/AID2-Art/wiki/Evolution-of-the-GitHub-forks-made-by-Anons) made by Anons. 
+[Evolution of the GitHub forks](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Evolution-of-the-GitHub-forks-made-by-Anons) made by Anons. 
 
 [Guide on how to make the Colab version look nice on mobile](https://github.com/Kornilov1/AID2-Art/wiki/Guide-on-how-to-make-the-Colab-version-look-nice-on-mobile).
  
