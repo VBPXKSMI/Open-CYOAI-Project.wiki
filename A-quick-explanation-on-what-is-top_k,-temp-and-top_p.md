@@ -91,10 +91,10 @@ The easiest way for you to change this values is to use the offline version and 
 There are 2 ways to achieve that: an automatic and a manual one.
 
 (X) Automatic tweak code when starting the game:
->
-    This tweak allows you to set the values when you first run the game, so you don't have to keep going back and manually edit the source code.
-    Just replace the block of old code (on your end) with the new one (in the pastebin) in play.py: >https://pastebin.com/vkHJ6AVj
-    It should look like this: >https://i.ibb.co/vVcwY10/1576056034833-tweak-for-different-temp-and-top-k-values-in-game.png
+
+>This tweak allows you to set the values when you first run the game, so you don't have to keep going back and manually edit the source code.
+>Just replace the block of old code (on your end) with the new one [here](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Automatic-tweak-code-when-starting-the-game), in play.py.
+>It should look [like this](https://i.ibb.co/vVcwY10/1576056034833-tweak-for-different-temp-and-top-k-values-in-game.png).
 
 
 (X) Manual edits:
@@ -145,5 +145,5 @@ There are 2 ways to achieve that: an automatic and a manual one.
 ================================================================
 
 This shit is probably not necessary, not really sure what it does (probably a template of the finished product after tampering successfully with the top_k and temp values):
->
-    Properly indented play.py with the set temperature command : >https://pastebin.com/AMYbspLN
+
+>[Properly indented play.py with the set temperature command](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Properly-indented-play.py-with-the-set-temperature-command).
