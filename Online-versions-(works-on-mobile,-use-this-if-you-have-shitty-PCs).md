@@ -14,7 +14,7 @@ GitHub forks of [thadunge2](https://github.com/thadunge2/AIDungeon) and [CloverA
 
 [Evolution of the GitHub forks](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Evolution-of-the-GitHub-forks-made-by-Anons) made by Anons. 
 
-[Guide on how to make the Colab version look nice on mobile](https://github.com/Kornilov1/AID2-Art/wiki/Guide-on-how-to-make-the-Colab-version-look-nice-on-mobile).
+[Guide on how to make the Colab version look nice on mobile](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Guide-on-how-to-make-the-Colab-version-look-nice-on-mobile).
  
 ================================================================
  
@@ -22,12 +22,12 @@ GitHub forks of [thadunge2](https://github.com/thadunge2/AIDungeon) and [CloverA
  
 ================================================================
 
-To modify a fork (only if you are using the Colab version) [so that it can save directly into your pc](https://github.com/Kornilov1/AID2-Art/wiki/To-modify-a-fork-(only-if-you-are-using-the-Colab-version)-so-that-it-can-save-directly-to-your-PC).
+To modify a fork (only if you are using the Colab version) [so that it can save directly into your pc](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/To-modify-a-fork-(only-if-you-are-using-the-Colab-version)-so-that-it-can-save-directly-to-your-PC).
 
-[Same as above](https://github.com/Kornilov1/AID2-Art/wiki/Same-as-above-but-no-play.py-edits) but no play.py edits. 
+[Same as above](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Same-as-above-but-no-play.py-edits) but no play.py edits. 
  
-[How to set up your own fork](https://github.com/Kornilov1/AID2-Art/wiki/How-to-set-up-your-own-fork-(not-tested,-but-should-work)) (not tested, but should work).
+[How to set up your own fork](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/How-to-set-up-your-own-fork-(not-tested,-but-should-work)) (not tested, but should work).
  
 [Author's official site](http://www.aidungeon.io/).
 
-[Mormon-jew ANDROID APK + IOS version](https://github.com/Kornilov1/AID2-Art/wiki/Mormon-jew-ANDROID-APK-plus-IOS-versions).
+[Mormon-jew ANDROID APK + IOS version](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Mormon-jew-ANDROID-APK-plus-IOS-versions).
