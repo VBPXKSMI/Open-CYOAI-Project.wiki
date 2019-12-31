@@ -8,7 +8,7 @@
 
 [Old Colab v1.0](https://colab.research.google.com/github/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/blob/master/Old_Open_CYOAI_Colab.ipynb) that doesn't seem to disconnect.
 
-[Altenative Colab](https://colab.research.google.com/github/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/blob/beta/Open_CYOAI_Colab.ipynb) (Beta).
+[Colab (Beta)](https://colab.research.google.com/github/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/blob/beta/Open_CYOAI_Colab.ipynb).
 
 GitHub forks of [thadunge2](https://github.com/thadunge2/AIDungeon) and [CloverAnon](https://github.com/cloveranon/Clover-Edition), for use in the Colab. 
 
