@@ -1,0 +1,2 @@
+[Home](https://github.com/Kornilov1/AID2-Art/wiki)
+* [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/Kornilov1/AID2-Art/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
