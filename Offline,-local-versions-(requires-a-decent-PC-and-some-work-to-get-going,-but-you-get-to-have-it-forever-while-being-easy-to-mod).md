@@ -10,7 +10,7 @@ A quick explanation on what is top_k, Temperature (temp) and top_p and how to me
 
 ================================================================
 
-                                             ADDONS AND MORE
+                                         ADDONS AND MORE
 
 ================================================================
 
