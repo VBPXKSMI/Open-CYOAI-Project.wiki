@@ -1,3 +1,3 @@
 [Home](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki)
 * [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
-* https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Offline,-local-versions-(requires-a-decent-PC-and-some-work-to-get-going,-but-you-get-to-have-it-forever-while-being-easy-to-mod)
+* [Offline, local versions (requires a decent PC and some work to get going, but you get to have it forever while being easy to mod)](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Offline,-local-versions-(requires-a-decent-PC-and-some-work-to-get-going,-but-you-get-to-have-it-forever-while-being-easy-to-mod))
