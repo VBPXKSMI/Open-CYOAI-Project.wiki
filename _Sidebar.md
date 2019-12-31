@@ -1,2 +1,2 @@
 [Home](https://github.com/Kornilov1/AID2-Art/wiki)
-* [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/Kornilov1/AID2-Art/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
+* [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
