@@ -6,8 +6,7 @@
 
 How To Install AI Dungeon 2 Locally On Windows [(Manual and Automatic installations)](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)).
 
-A quick explanation on what is top_k, Temperature (temp) and top_p and how to mess with them: >https://pastebin.com/f1dM2GgU
-
+A quick explanation on [what is top_k, Temperature (temp) and top_p](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/A-quick-explanation-on-what-is-top_k,-temp-and-top_p) and how to mess with them.
 
 ================================================================
 
