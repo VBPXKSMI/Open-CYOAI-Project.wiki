@@ -57,38 +57,30 @@ To see more info on how to do it, click [here](https://github.com/cloveranon/Clo
 
 **Quick troubleshooting:**
 
->
     > pip not recognized
     (X)	Python wasn't added to PATH. Rerun the python installer, select modify, enable pip, hit next, enable "Add Python to environment variables," and hit install.
 
->
     > ERROR: Could not find a version that satisfies the requirement tensorflow (from versions: none)
     (X)	You either have Python 32-bit or version v3.8. Uninstall and get the right download.
 
->
     > If you have problems installing python on Windows 10: 
     (X)	Windows 10 makes a stupid fucking alias to help you install python, but if you already installed it. It doesn't recognize it.
     Basically running python from command prompt will open windows store if you didn't install it from windows store. To solve it just go into "manage app execution aliases" and disable python in there, you may need to restart your computer.
 
->
     > How fast does the Local offline version run on only the CPU?
     (X)	Local response time depends on number of CPU cores, amount of RAM, Bus size on CPUs, Mobo/Bus speeds, and Tensorflow's version. You can try to downgrade to Tensorflow 1.14 or 1.13 to speed up the AI.
 
->
     > If, for whatever reason, you are using a censored version just do:
     (X)	Replace "return pf.censor(text)" with "return text" in story/utils.py line 71
 
->
     > Is there a way to tell the AI Dungeon to use my CPU over GPU and vice versa?
     (X)	It will switch to CPU if it sees your GPU is up to no good (or at least if you miss some CUDA stuff). You can also install tensorflow 1.14, which is a CPU only version so it won't even try. Newer versions than 1.14 are for both CPU and GPU, it will probably try running it through GPU first but should switch to cpu after throwing some errors on startup.
     Or you can try this in cmd: "pip uninstall tensorflow-gpu"
 
->
     > How can I use a background image in cmd like I see people using?
     (X)	Windows and Linux shells lets you use background images for your terminal (only if using Powershell). End result should look something like this: 
     >https://i.ibb.co/RD7ZShf/1576562191889.jpg
 
->
     > How do I stop AI Dungeon from allocating 125MB of VRAM on every GPU it finds? I don't want to make the other people using this server suspicious.
     (X)	This is a bug with Tensorflow 1. There's supposedly a "max_devices" GPU option you can set to make it only run on 1 GPU.
     Add these lines at the top of play.py (put this after "import os", obviously):
@@ -108,27 +100,31 @@ To see more info on how to do it, click [here](https://github.com/cloveranon/Clo
 **Performance Fix:**
  
 If your CPU was made in the last decade it probably supports AVX2. If you run tensorflow with AVX2 support, you will have potentially slightly faster calculations. This tensorflow build has those CPU optimizations, try it if you want but it is not necessary.
-1) Download this guy's pre-compiled tensorflow: https://github.com/fo40225/tensorflow-windows-wheel/tree/master/1.14.0/py37/CPU/avx2
-(you just do pip install "name of the whl" from the folder where it's saved, don't fucking change the name or it will break) (or, go to the folder where you downloaded the file and type cmd in the path thingy). Then:
-2) pip uninstall tensorflow
-3) pip uninstall tensorboard
-4) pip uninstall tensorflow_estimator
-5) pip install tensorflow-1.14.0-cp37-cp37m-win_amd64.whl
+
+    1) Download this guy's pre-compiled tensorflow: https://github.com/fo40225/tensorflow-windows-wheel/tree/master/1.14.0/py37/CPU/avx2
+    (you just do pip install "name of the whl" from the folder where it's saved, don't fucking change the name or it will break) (or, go to the folder where you downloaded the file and type cmd in the path thingy). 
+    Then:
+    2) Run the command "pip uninstall tensorflow"
+    3) Run the command "pip uninstall tensorboard"
+    4) Run the command "pip uninstall tensorflow_estimator"
+    5) Run the command "pip install tensorflow-1.14.0-cp37-cp37m-win_amd64.whl"
 
 ================================================================
 
 **Manual install:**
 
-1) Install Python 3.7.5, 64-bit. Make sure you enable adding python to PATH when installing. If you plan to use the GPU, also install CUDA toolkit (latest release should be fine) and cuDNN (make sure this version matches your CUDA Toolkit version)
-2) Download the windows version of the game from this torrent (in this instance, only use the "AIDungeon" folder, ignore the rest) (don't be a leecher and keep seeding): magnet:?xt=urn:btih:dcff0d93ab2b1cad2823360e31d3668b93a81510
-3) Open a command prompt in whatever folder you extracted the game into (just type "cmd" into the folder's url and hit enter).
-4) Run the command "pip install tensorflow" for the CPU version or "pip install tensorflow-gpu" for the GPU version. If you have tensorflow issues later on, try "pip install tensorflow==1.14".
-5) Run the command "pip install pyyaml"
-6) Run the command "pip install -r requirements.txt"
-7) Run the command "python play.py" and it should start the game
+    1) Install Python 3.7.5, 64-bit. Make sure you enable adding python to PATH when installing. If you plan to use the GPU, also install CUDA toolkit (latest release should be fine) and cuDNN (make sure this version matches your CUDA Toolkit version)
+    2) Download the windows version of the game from this torrent (in this instance, only use the "AIDungeon" folder, ignore the rest) (don't be a leecher and keep seeding): magnet:?xt=urn:btih:dcff0d93ab2b1cad2823360e31d3668b93a81510
+    3) Open a command prompt in whatever folder you extracted the game into (just type "cmd" into the folder's url and hit enter).
+    4) Run the command "pip install tensorflow" for the CPU version or "pip install tensorflow-gpu" for the GPU version. If you have tensorflow issues later on, try "pip install tensorflow==1.14".
+    5) Run the command "pip install pyyaml"
+    6) Run the command "pip install -r requirements.txt"
+    7) Run the command "python play.py" and it should start the game
 
-To run the game easily after a manual install, try this:
-1) Make ".txt" file in the main folder. 
-2) Type the command you use to run the game into the ".txt" file (python play.py) and save it. 
-3) Rename the file from "whatever.txt" to "whatever.bat". 
+To run the game easily after a manual install, do this:
+
+    1) Make ".txt" file in the main folder. 
+    2) Type the command you use to run the game into the ".txt" file (python play.py) and save it. 
+    3) Rename the file from "whatever.txt" to "whatever.bat". 
+
 And done, you have a working program that will automatically open "cmd" and run that command for you, starting the game in one easy click.
