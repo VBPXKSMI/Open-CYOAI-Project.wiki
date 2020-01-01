@@ -28,9 +28,9 @@ How To Install AI Dungeon 2 Locally On Windows from scratch (DIY): >https://past
 
 [AI Dungeon 2 icon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/AI-Dungeon-2-icon,-for-the-batch-that-plays-the-game), for the batch file that plays the game.
 
-In-game Editor Addon: >https://pastebin.com/R8TsWNns
+[In-game Editor Addon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/In-game-Editor-Addon).
 
-"Context" Variable Addon: >https://pastebin.com/Z8zbkb1z
+["Context" Variable Addon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/%22Context%22-Variable-Addon).
 
 For if you would like your story to be narrated: >https://pastebin.com/c6eBUH2Y
 
