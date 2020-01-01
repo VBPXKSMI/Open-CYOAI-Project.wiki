@@ -10,7 +10,7 @@ Also, near the end of the page there is a supposed fix that improves performance
 
 ================================================================
 
-**Requirements**: either 16+ GB of RAM to run this on your CPU or have a CUDA enabled GPU with more than 12GB of VRAM (lower specs will run the game slower, you have been warned).
+**Requirements**: 64-bit Windows, either 16+ GB of RAM to run this on your CPU or have a CUDA enabled GPU with more than 12GB of VRAM (lower specs will run the game slower, you have been warned).
 
 ================================================================
 
@@ -47,7 +47,7 @@ Current fix:
 
 **About Clover Edition:**
 
-**Requirements**: either 8+ GB of RAM to run this on your CPU or have a CUDA enabled GPU with more than 6GB of VRAM (lower specs will run the game slower, you have been warned).
+**Requirements**: 64-bit Windows, either 8+ GB of RAM to run this on your CPU or have a CUDA enabled GPU with more than 6GB of VRAM (lower specs will run the game slower, you have been warned).
 
 Clover Edition recently started to use PyTorch, that's the main reason why the game requirements are so much lower. The installation process is a bit more complicated than what was depicted above, but is still doable.
 
