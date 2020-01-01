@@ -16,13 +16,14 @@ Also, near the end of the page there is a supposed fix that improves performance
 
 **Automatic install:**
 
-    1) Download the Windows version of the game from this torrent (don't be a leecher and keep seeding): 
+    1) If you have "Python" installed, unistall it.
+    2) Download the Windows version of the game from this torrent (don't be a leecher and keep seeding): 
     magnet:?xt=urn:btih:dcff0d93ab2b1cad2823360e31d3668b93a81510&dn=AIDun2EASY.zip
     This contains batch files and the correct python installer included for dead-simple installing.
-    2) Just FOLLOW the instructions. 
-    3) CHECK the box that say "Add Python 3.7 to PATH" in the Python installer. 
-    4) DON'T TOUCH the pip installs until it says "Press any key to continue...". 
-    5) "RunAIDungeon.bat", is like a shortcut to launch the game after it's installed.  
+    3) Just FOLLOW the instructions. 
+    4) CHECK the box that say "Add Python 3.7 to PATH" in the Python installer. 
+    5) DON'T TOUCH the pip installs until it says "Press any key to continue...". 
+    6) "RunAIDungeon.bat", is like a shortcut to launch the game after it's installed.  
 
 ================================================================
 
@@ -52,6 +53,20 @@ Current fix:
 Clover Edition recently started to use PyTorch, that's the main reason why the game requirements are so much lower. The installation process is a bit more complicated than what was depicted above, but is still doable.
 
 To see more info on how to do it, click [here](https://github.com/cloveranon/Clover-Edition) and follow the instructions.
+
+================================================================
+
+**Performance Fix:**
+ 
+If your CPU was made in the last decade it probably supports AVX2. If you run tensorflow with AVX2 support, you will have potentially slightly faster calculations. This tensorflow build has those CPU optimizations, try it if you want but it is not necessary.
+
+    1) Download this guy's pre-compiled tensorflow: https://github.com/fo40225/tensorflow-windows-wheel/tree/master/1.14.0/py37/CPU/avx2
+    (you just do pip install "name of the whl" from the folder where it's saved, don't fucking change the name or it will break) (or, go to the folder where you downloaded the file and type cmd in the path thingy). 
+    Then:
+    2) Run the command "pip uninstall tensorflow"
+    3) Run the command "pip uninstall tensorboard"
+    4) Run the command "pip uninstall tensorflow_estimator"
+    5) Run the command "pip install tensorflow-1.14.0-cp37-cp37m-win_amd64.whl"
 
 ================================================================
 
@@ -95,27 +110,23 @@ To see more info on how to do it, click [here](https://github.com/cloveranon/Clo
     
     (X)	Then you can run play.py --gpus <gpu1> <gpu2>... to explicitly tell it which GPUs to run on. Or you can leave out the argument and it will just run on GPU 0.
 
-================================================================
+    > While I played the game I get an OOM (out of memory) error."
+    (X)	You ran out of memory, probably because you played it in GPU mode. To force CPU mode, go to where your CUDA bin folder is and delete the "cudnn64_7.dll" file.
 
-**Performance Fix:**
- 
-If your CPU was made in the last decade it probably supports AVX2. If you run tensorflow with AVX2 support, you will have potentially slightly faster calculations. This tensorflow build has those CPU optimizations, try it if you want but it is not necessary.
+    > Upon launching the game I get "encoder.json is missing".
+    (X)	Your model files are missing, make sure they are located inside your AI Dungeon folder in "\generator\gpt2\models\model_v5".
 
-    1) Download this guy's pre-compiled tensorflow: https://github.com/fo40225/tensorflow-windows-wheel/tree/master/1.14.0/py37/CPU/avx2
-    (you just do pip install "name of the whl" from the folder where it's saved, don't fucking change the name or it will break) (or, go to the folder where you downloaded the file and type cmd in the path thingy). 
-    Then:
-    2) Run the command "pip uninstall tensorflow"
-    3) Run the command "pip uninstall tensorboard"
-    4) Run the command "pip uninstall tensorflow_estimator"
-    5) Run the command "pip install tensorflow-1.14.0-cp37-cp37m-win_amd64.whl"
+    > When I try to run AIDungeon, I get the error "ImportError: DLL load failed: A dynamic link library (DLL) initialization routine failed".
+    (X)	Your CPU doesn't support the "Perfotmance Fix" (AVX2). The only solution is to upgrade your CPU or run the command "pip uninstall tensorflow-1.14.0-cp37-cp37m-win_amd64.whl" and install the default version of tensorflow again.
 
 ================================================================
 
 **Manual install:**
 
-    1) Install Python 3.7.5, 64-bit. Make sure you enable adding python to PATH when installing. If you plan to use the GPU, also install CUDA toolkit (latest release should be fine) and cuDNN (make sure this version matches your CUDA Toolkit version)
-    2) Download the windows version of the game from this torrent (in this instance, only use the "AIDungeon" folder, ignore the rest) (don't be a leecher and keep seeding): magnet:?xt=urn:btih:dcff0d93ab2b1cad2823360e31d3668b93a81510
-    3) Open a command prompt in whatever folder you extracted the game into (just type "cmd" into the folder's url and hit enter).
+    1) If you have "Python" installed, unistall it. Then install Python 3.7.5, 64-bit. Make sure you enable adding python to PATH when installing. 
+    If you plan to use the GPU, also install CUDA Toolkit (latest release should be fine, but it's recommended to use CUDA 10.0) and cuDNN (make sure this version matches your CUDA Toolkit version, it's v7.6.5 for CUDA 10.0).
+    2) Download the Windows version of the game from this torrent (in this instance, only download the "AIDungeon" folder, ignore the rest, although you can use the Python installer over there if you didn't install Python yet) (don't be a leecher and keep seeding): magnet:?xt=urn:btih:dcff0d93ab2b1cad2823360e31d3668b93a81510
+    3) Open a command prompt ("cmd") in whatever folder you extracted the game into (just type "cmd" into the folder's url and hit enter).
     4) Run the command "pip install tensorflow" for the CPU version or "pip install tensorflow-gpu" for the GPU version. If you have tensorflow issues later on, try "pip install tensorflow==1.14".
     5) Run the command "pip install pyyaml"
     6) Run the command "pip install -r requirements.txt"
