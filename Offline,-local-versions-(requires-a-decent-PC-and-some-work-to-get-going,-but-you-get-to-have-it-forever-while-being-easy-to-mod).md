@@ -14,8 +14,6 @@ A quick explanation on [what is top_k, Temperature (temp) and top_p](https://git
 
 ================================================================
 
-How To Install AI Dungeon 2 Locally On Windows from scratch (DIY): >https://pastebin.com/UMUV0KTw
-
 [How to save locally and disable Google Cloud saving](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/How-to-save-locally-and-disable-Google-Cloud-saving).
 
 [Local Mediafire version](https://www.mediafire.com/file/q9xrw39azz1j90e/AIDungeon2_Uncensored.zip/file) (seriously outdated and works worse than the torrent version, but might prove useful to someone).
