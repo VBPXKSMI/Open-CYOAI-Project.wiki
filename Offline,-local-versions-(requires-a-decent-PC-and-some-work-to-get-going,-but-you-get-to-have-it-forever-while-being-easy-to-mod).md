@@ -26,7 +26,7 @@ How To Install AI Dungeon 2 Locally On Windows from scratch (DIY): >https://past
 
 [“Print” Command Fix](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/%E2%80%9CPrint%E2%80%9D-Command-Fix).
 
-[AI Dungeon 2 icon, for the batch that plays the game](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/AI-Dungeon-2-icon,-for-the-batch-that-plays-the-game).
+[AI Dungeon 2 icon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/AI-Dungeon-2-icon,-for-the-batch-that-plays-the-game), for the batch that plays the game.
 
 In-game Editor Addon: >https://pastebin.com/R8TsWNns
 
