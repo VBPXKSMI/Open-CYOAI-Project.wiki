@@ -8,3 +8,4 @@
    * [What is top_k, Temperature (temp) and top_p](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/A-quick-explanation-on-what-is-top_k,-temp-and-top_p)
 * [Possible sites things to fine tune the AI with](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Possible-sites---things-to-fine-tune-the-AI-with)
 * [Easy guide on how to fully screencap your stories](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Easy-guide-on-how-to-fully-screencap-your-stories)
+* [General Advice Info](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/General-Advice-Info)
