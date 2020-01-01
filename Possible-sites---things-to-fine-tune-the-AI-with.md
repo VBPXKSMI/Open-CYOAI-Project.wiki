@@ -52,7 +52,7 @@ Other sites / non porn related things:
 
 ================================================================
 
-          IDEAS, SITES, NON-DIRECT DOWNLOAD LINKS AND OTHER RANDOM THINGS COMPLETELY UNSORTED
+    IDEAS, SITES, NON-DIRECT DOWNLOAD LINKS AND OTHER RANDOM THINGS COMPLETELY UNSORTED
 
 ================================================================
 
