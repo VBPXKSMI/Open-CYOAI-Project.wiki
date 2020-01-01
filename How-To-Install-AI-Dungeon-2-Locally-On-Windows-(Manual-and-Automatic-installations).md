@@ -126,5 +126,8 @@ To run the game easily after a manual install, do this:
     1) Make ".txt" file in the main folder. 
     2) Type the command you use to run the game into the ".txt" file (python play.py) and save it. 
     3) Rename the file from "whatever.txt" to "whatever.bat". 
+    The inside of ".bat" should look something like this:
+    python play.py
+    pause
 
 And done, you have a working program that will automatically open "cmd" and run that command for you, starting the game in one easy click.
