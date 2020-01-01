@@ -32,6 +32,6 @@ How To Install AI Dungeon 2 Locally On Windows from scratch (DIY): >https://past
 
 ["Context" Variable Addon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/%22Context%22-Variable-Addon).
 
-For if you would like your story to be narrated: >https://pastebin.com/c6eBUH2Y
+[For if you would like your story to be narrated](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/For-if-you-would-like-your-story-to-be-narrated).
 
-RedditNiggers Mods (not tested, probably are full of shit, but take them if you want): >https://pastebin.com/z2YefVg1
+[RedditNiggers Mods](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/RedditNiggers-Mods-(not-tested,-probably-are-full-of-shit,-but-take-them-if-you-want)) (not tested, probably are full of shit, but take them if you want).
