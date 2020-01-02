@@ -4,7 +4,7 @@
 
 ================================================================
 
-> [Trained models by made Anons](https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw).
+> [Trained models made by Anons](https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw).
 
 > [Contact link to upload models to the Mega](https://mega.nz/C!NhMmlYoC).
 
