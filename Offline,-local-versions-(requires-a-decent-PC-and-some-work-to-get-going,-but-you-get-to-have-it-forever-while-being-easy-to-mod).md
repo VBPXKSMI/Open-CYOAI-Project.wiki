@@ -28,7 +28,7 @@ A quick explanation on [what is top_k, Temperature (temp) and top_p](https://git
 
 [In-game Editor Addon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/In-game-Editor-Addon).
 
-[Context Variable Addon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/%22Context%22-Variable-Addon).
+[Context Variable Addon](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Context-Variable-Addon).
 
 [For if you would like your story to be narrated](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/For-if-you-would-like-your-story-to-be-narrated).
 
