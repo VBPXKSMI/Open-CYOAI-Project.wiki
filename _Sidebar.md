@@ -9,3 +9,4 @@
 * [Possible sites things to fine tune the AI with](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Possible-sites---things-to-fine-tune-the-AI-with)
 * [Easy guide on how to fully screencap your stories](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Easy-guide-on-how-to-fully-screencap-your-stories)
 * [General Advice - Info](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/General-Advice-Info)
+* [Colab Troubleshooting](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Colab-Troubleshooting)
