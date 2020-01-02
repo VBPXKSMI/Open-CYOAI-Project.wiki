@@ -6,7 +6,7 @@
 - Your starting prompts can make or break your gameplay. In more ways than one.
 - Prompts have a limit of 2500 characters, the more you write the more intricate content you get.
 - Occasionally, every 20 posts or so, the A.I. could use reminding on what is going on.
-- The game is best played by replying in the second person (**never write "you" at the start of your action**, since the AI automatically fills a "you" before it) (also not typing it prevents the duplicate of "you"s in the public Google Cloud saves, fixed in modded versions).
+- The game is best played by replying in the second person (**never write "you" at the start of your action**, since the AI automatically fills a "you" before it) (also not typing it prevents the duplicate of "you"s in the public Google Cloud saves, **fixed in modded versions**).
 - Replies should be more than a few words if you can help it, but it depends on you.
 - Don't forget you can use "revert".
 - If you know your game is about to crash, save ASAP. Restart, load your save, and "revert" to a stable response.
