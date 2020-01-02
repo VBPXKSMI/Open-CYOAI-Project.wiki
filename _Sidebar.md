@@ -13,3 +13,4 @@
 * [Colab Troubleshooting](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Colab-Troubleshooting)
 * [How to save your AI from becoming retarded](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/How-to-save-your-AI-from-becoming-retarded)
 * [How to make the Colab version look nice on mobile](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/How-to-make-the-Colab-version-look-nice-on-mobile)
+* [Drawfag OC](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/wiki/Drawfag-OC)
