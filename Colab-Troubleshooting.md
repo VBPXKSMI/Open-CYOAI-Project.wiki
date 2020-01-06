@@ -43,7 +43,7 @@ Now then, let's go through some common errors and how to fix them.
     
     In the meantime while they fix it currently the 1.0 version has been completely stable for me and hasn't disconnected once. If you have all the files already downloaded in your google drive you can just follow these steps and start playing right now:
     
-    1. Go to https://colab.research.google.com/github/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab/blob/master/Old_Open_CYOAI_Colab.ipynb
+    1. Go to https://colab.research.google.com/github/OpenCYOAI/OpenCYOAI/blob/master/Old_Open_CYOAI_Colab.ipynb
     2. Make a copy of the colab like you usually would.
     3. Run CELL 1 : Installing dependencies and mounting GDrive
     4. Run CELL 1 : Play
