@@ -1,4 +1,4 @@
-[Home](https://github.com/OpenCYOAI/OpenCYOAI/wiki)
+[Home](https://github.com/Kornilov1/Open-CYOAI-Project/wiki)
 * [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
    * [Up to date Colab](https://colab.research.google.com/github/OpenCYOAI/OpenCYOAI/blob/master/Open_CYOAI.ipynb)
    * [Old Colab v1.0](https://colab.research.google.com/github/OpenCYOAI/OpenCYOAI/blob/master/Old_Open_CYOAI_Colab.ipynb)
