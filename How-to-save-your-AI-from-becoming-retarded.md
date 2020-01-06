@@ -12,7 +12,7 @@ NOW **THIS PART IS IMPORTANT** this is the main thing that will help you solve p
 
 **Chapter 2: Problems and solutions**
 
-Problem 1: AI cannot stop repeating herself: Probably the most annoying thing that could happen. It is common on low temps and due to the shit model the mormon implemented, she really thinks is safe to repeat herself over and over again. The moment it happens revert that shit immediatly and find another way to continue your adventure. If it keeps happening, revert 2 times, you are never sure. In case you are retarded to not hear that advice, augment the temp and retry until the repeat is gone.
+Problem 1: AI cannot stop repeating herself: Probably the most annoying thing that could happen. It is common on low temps and due to the shit model (((HE))) implemented, she really thinks is safe to repeat herself over and over again. The moment it happens revert that shit immediatly and find another way to continue your adventure. If it keeps happening, revert 2 times, you are never sure. In case you are retarded to not hear that advice, augment the temp and retry until the repeat is gone.
 
 Problem 2: AI is spouting nonsense:  This happens because you were stupid with a high temp play and you allowed yourself to ignore whatever the AI was spitting. NEVER ignore what the AI says. She will remember the conversation for up to 20 lines and if the only things she reads is non-sense, guess what genious, she will spout nonsense on whatever you do. For this case you really need the "/remember" for your story, and then do "/context" . After that, you copy the context given and you paste it in a new game with a custom genre. This is in a way saving, not the code, but the story you created and it is quite helpful for most players.  
 
