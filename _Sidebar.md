@@ -13,7 +13,7 @@
 * [Easy guide on how to fully screencap your stories](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/Easy-guide-on-how-to-fully-screencap-your-stories)
 * [General Advice and Info](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/General-Advice-and-Info)
 * [Colab Troubleshooting](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/Colab-Troubleshooting)
-* [How to save your AI from becoming retarded]https://github.com/Kornilov1/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded)
+* [How to save your AI from becoming retarded](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded)
 * [How to make the Colab version look nice on mobile](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/How-to-make-the-Colab-version-look-nice-on-mobile)
 * [How to make the AI display images related to the text](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/How-to-make-the-AI-display-images-related-to-the-text)
 * [Drawfag OC](https://github.com/Kornilov1/Open-CYOAI-Project/wiki/Drawfag-OC)
