@@ -1,12 +1,12 @@
-**READ THIS FIRST!** 
+**READ THIS FIRST!**
 
-This offline version contains only the original AI Dungeon 2 base game, with only being uncensored by default as an addon. 
+This offline version contains only the original AI Dungeon 2 base game, with only being uncensored by default as an addon.
 
-There are 2 ways of installing this (both using the same torrent), the first one bellow is simpler and comes with batch files that automates most things. The second one is the manual version where you will have to do everything yourself, it's at the end of the page. Both versions are the same, it just changes how you install them. 
+There are 2 ways of installing this (both using the same torrent), the first one bellow is simpler and comes with batch files that automates most things. The second one is the manual version where you will have to do everything yourself, it's at the end of the page. Both versions are the same, it just changes how you install them.
 
 Bellow that, there is information on how to easily update the game with whatever GitHub fork you desire, beware that there is a modded version that requires extra steps to get it going so read the instructions for it BEFORE doing anything else if you intend on using it.
 
-Also, near the end of the page there is a supposed fix that improves performance of the game, try it if you want but it is not necessary. 
+Also, near the end of the page there is a supposed fix that improves performance of the game, try it if you want but it is not necessary.
 
 ================================================================
 
@@ -17,26 +17,26 @@ Also, near the end of the page there is a supposed fix that improves performance
 **Automatic install:**
 
     1) If you have "Python" installed, unistall it.
-    2) Download the Windows version of the game from this torrent (don't be a leecher and keep seeding): 
+    2) Download the Windows version of the game from this torrent (don't be a leecher and keep seeding):
     magnet:?xt=urn:btih:dcff0d93ab2b1cad2823360e31d3668b93a81510&dn=AIDun2EASY.zip
     This contains batch files and the correct python installer included for dead-simple installing.
-    3) Just FOLLOW the instructions. 
-    4) CHECK the box that say "Add Python 3.7 to PATH" in the Python installer. 
-    5) DON'T TOUCH the pip installs until it says "Press any key to continue...". 
+    3) Just FOLLOW the instructions.
+    4) CHECK the box that say "Add Python 3.7 to PATH" in the Python installer.
+    5) DON'T TOUCH the pip installs until it says "Press any key to continue...".
     6) "RunAIDungeon.bat", is like a shortcut to launch the game after it's installed.  
 
 ================================================================
 
-**Updating the local version:**
+**Updating your local install to use a modded version**
 
-It is possible to update your local version by simply downloading the ".zip" of whatever GitHub fork you want to use. Then, simply take those files and overwrite with them in the root folder of your local version (to revert to the base/original version, I advise to make a copy elsewhere of every folder the ".zip" changes, then you only need to delete the updated folders and copy back the original ones to restore the base game).
- 
-Beware that it's very likely that, when you update, it will give you an error when trying to play. So you will have to edit the "AUTO INSTALL FOR BRAINDEAD COOMERS" batch so that it also installs whatever thing you are lacking, and then run it (if you installed manually, the process is similar, you just need to type the commands in "cmd"). 
+The are 2 GitHub forks (modded version) you can use: by [thadunge2](https://github.com/thadunge2/AIDungeon) and by [CloverAnon](https://github.com/cloveranon/Clover-Edition).
 
-The are 2 GitHub forks you can use by [thadunge2](https://github.com/thadunge2/AIDungeon) and [CloverAnon](https://github.com/cloveranon/Clover-Edition).
+It is possible to use a modded version developed by Anons by simply downloading the ".zip" of whatever GitHub fork you wanted to use. Then, simply take those files and overwrite with them in the root folder of your local version (to revert to the base/original version, I advise to have a copy elsewhere of the base game that came with the torrent, then you would only need to delete the modded version folder and copy back the base game one to restore the base game).
+
+Beware that it's very likely that, when you use a modded version, it will give you an error when trying to play. So you will have to edit the "AUTO INSTALL FOR BRAINDEAD COOMERS" batch so that it also installs whatever thing you are lacking, and then run it (if you installed manually, the process is similar, you just need to type the commands in "cmd").
 
 Current fix:
- 
+
     !pip install regex
     !pip install profanityfilter
     !pip install playsound
@@ -46,22 +46,23 @@ Current fix:
     !pip install transformers
     !pip install torch
 
+**VERY IMPORTANT**
 **About Clover Edition:**
 
 **Requirements**: 64-bit Windows, either 8+ GB of RAM to run this on your CPU or have a CUDA enabled GPU with more than 6GB of VRAM (lower specs will run the game slower, you have been warned).
 
 Clover Edition recently started to use PyTorch, that's the main reason why the game requirements are so much lower. The installation process is a bit more complicated than what was depicted above, but is still doable.
 
-To see more info on how to do it, click [here](https://github.com/cloveranon/Clover-Edition) and follow the instructions.
+To see more info on how to do it, **click [here](https://github.com/cloveranon/Clover-Edition) and follow the instructions**.
 
 ================================================================
 
 **Performance Fix:**
- 
+
 If your CPU was made in the last decade it probably supports AVX2. If you run tensorflow with AVX2 support, you will have potentially slightly faster calculations. This tensorflow build has those CPU optimizations, try it if you want but it is not necessary.
 
     1) Download this guy's pre-compiled tensorflow: https://github.com/fo40225/tensorflow-windows-wheel/tree/master/1.14.0/py37/CPU/avx2
-    (you just do pip install "name of the whl" from the folder where it's saved, don't fucking change the name or it will break) (or, go to the folder where you downloaded the file and type cmd in the path thingy). 
+    (you just do pip install "name of the whl" from the folder where it's saved, don't fucking change the name or it will break) (or, go to the folder where you downloaded the file and type cmd in the path thingy).
     Then:
     2) Run the command "pip uninstall tensorflow"
     3) Run the command "pip uninstall tensorboard"
@@ -78,7 +79,7 @@ If your CPU was made in the last decade it probably supports AVX2. If you run te
     > ERROR: Could not find a version that satisfies the requirement tensorflow (from versions: none)
     (X)	You either have Python 32-bit or version v3.8. Uninstall and get the right download.
 
-    > If you have problems installing python on Windows 10: 
+    > If you have problems installing python on Windows 10:
     (X)	Windows 10 makes a stupid fucking alias to help you install python, but if you already installed it. It doesn't recognize it.
     Basically running python from command prompt will open windows store if you didn't install it from windows store. To solve it just go into "manage app execution aliases" and disable python in there, you may need to restart your computer.
 
@@ -93,13 +94,13 @@ If your CPU was made in the last decade it probably supports AVX2. If you run te
     Or you can try this in cmd: "pip uninstall tensorflow-gpu"
 
     > How can I use a background image in cmd like I see people using?
-    (X)	Windows and Linux shells lets you use background images for your terminal (only if using Powershell). End result should look something like this: 
+    (X)	Windows and Linux shells lets you use background images for your terminal (only if using Powershell). End result should look something like this:
     >https://i.ibb.co/RD7ZShf/1576562191889.jpg
 
     > How do I stop AI Dungeon from allocating 125MB of VRAM on every GPU it finds? I don't want to make the other people using this server suspicious.
     (X)	This is a bug with Tensorflow 1. There's supposedly a "max_devices" GPU option you can set to make it only run on 1 GPU.
     Add these lines at the top of play.py (put this after "import os", obviously):
-    
+
     import argparse
     parser = argparse.ArgumentParser()
     parser.add_argument('--gpus', nargs="+", default=["0"])
@@ -107,7 +108,7 @@ If your CPU was made in the last decade it probably supports AVX2. If you run te
     visible_devices = ",".join(args.gpus)
     os.environ["CUDA_VISIBLE_DEVICES"] = visible_devices
     print("running on gpus", visible_devices)
-    
+
     (X)	Then you can run play.py --gpus <gpu1> <gpu2>... to explicitly tell it which GPUs to run on. Or you can leave out the argument and it will just run on GPU 0.
 
     > While I played the game I get an OOM (out of memory) error."
@@ -123,7 +124,7 @@ If your CPU was made in the last decade it probably supports AVX2. If you run te
 
 **Manual install:**
 
-    1) If you have "Python" installed, unistall it. Then install Python 3.7.5, 64-bit. Make sure you enable adding python to PATH when installing. 
+    1) If you have "Python" installed, unistall it. Then install Python 3.7.5, 64-bit. Make sure you enable adding python to PATH when installing.
     If you plan to use the GPU, also install CUDA Toolkit (latest release should be fine, but it's recommended to use CUDA 10.0) and cuDNN (make sure this version matches your CUDA Toolkit version, it's v7.6.5 for CUDA 10.0).
     2) Download the Windows version of the game from this torrent (in this instance, only download the "AIDungeon" folder, ignore the rest, although you can use the Python installer over there if you didn't install Python yet) (don't be a leecher and keep seeding): magnet:?xt=urn:btih:dcff0d93ab2b1cad2823360e31d3668b93a81510
     3) Open a command prompt ("cmd") in whatever folder you extracted the game into (just type "cmd" into the folder's url and hit enter).
@@ -134,9 +135,9 @@ If your CPU was made in the last decade it probably supports AVX2. If you run te
 
 To run the game easily after a manual install, do this:
 
-    1) Make ".txt" file in the main folder. 
-    2) Type the command you use to run the game into the ".txt" file (python play.py) and save it. 
-    3) Rename the file from "whatever.txt" to "whatever.bat". 
+    1) Make ".txt" file in the main folder.
+    2) Type the command you use to run the game into the ".txt" file (python play.py) and save it.
+    3) Rename the file from "whatever.txt" to "whatever.bat".
     The inside of ".bat" should look something like this:
     python play.py
     pause
