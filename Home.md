@@ -1,4 +1,4 @@
-Welcome to the OpenCYOAI wiki!
+Welcome to the Open CYOAI Project wiki!
 
 Here you will find most info regarding AI Dungeon mods, how it functions, the different versions that exists, etc.
 
