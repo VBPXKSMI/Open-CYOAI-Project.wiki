@@ -12,7 +12,7 @@
 
 > [Some of the models made by Anons that were converted to PyTorch](https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA).
 
-> [CloverAnon datasets page](https://github.com/cloveranon/Clover-Edition/blob/master/DATASETS.md). 
+> [CloverAnon datasets page](https://github.com/cloveranon/Clover-Edition/blob/master/DATASETS.md).
 
 
 
@@ -28,7 +28,7 @@ Porn related:
 
 > [Here](https://mega.nz/#!Y6ozAQQb!MjTI68j3kChkOkNDtEDOqDWnBOAcTCYkws4SjbPeoVQ) is 280 MB (~60M words) of erotic fanfiction that can be fed as training/fine-tuning data; cleaned, formatted and tagged to the best of my abilities.
 
-> Models trained on HTTYD, Spyro Fanfics, some weird smut with dragons, some beast stuff and Overlord: 
+> Models trained on HTTYD, Spyro Fanfics, some weird smut with dragons, some beast stuff and Overlord:
 [Dragon model v1.0](https://mega.nz/#!4N10nSiA!4mLFFn2thmNIqtGPOCcXHHOauM12blCb32cIaO67jok)
 Reccomendations:
 Set timeout to 240 or 380.
@@ -37,7 +37,7 @@ That model wasn't trained that long with 1558M, so it'll either shit out gold or
 [Dragon model v2.0](https://mega.nz/#!UV82wShY!ABqkN71e-ClQP7ivKGLJ9OiPtqH4CkFeQYPVuV_ytOs)
 It might work better for some. But might work worse for some. I know my older one was better for sure at doing what I want.
 
-> [5MB of curated and formatted smut CYOA](https://www.mediafire.com/file/9ggqahtg1srgw4l/New_CYOA.txt/file), a mix of fantasy and modern with many different fetishes. Taken from CYOA sex stories. Lots of non-sexual events, battles, fights, magic, world building, and other nonsense mixed in with sexual fun. 90% fantasy and 10% modern. Might make a good addition to someone's smut training file. 
+> [5MB of curated and formatted smut CYOA](https://www.mediafire.com/file/9ggqahtg1srgw4l/New_CYOA.txt/file), a mix of fantasy and modern with many different fetishes. Taken from CYOA sex stories. Lots of non-sexual events, battles, fights, magic, world building, and other nonsense mixed in with sexual fun. 90% fantasy and 10% modern. Might make a good addition to someone's smut training file.
 
 ================================================================
 
@@ -99,7 +99,7 @@ Training on this would make the AI an expert at popular fictional universes. I i
 
 > Easy literature database to scrape: gutenberg.org
 
-> Lord of the Mysteries 
+> Lord of the Mysteries
 
 > There is a good CYOA series called "Endless Quest".
 
@@ -107,7 +107,7 @@ Training on this would make the AI an expert at popular fictional universes. I i
 
 > Pathfinder books.
 
-> About "gamerules" being incorporated into the training data, this site could be useful: http://textfiles.com/rpg/ 
+> About "gamerules" being incorporated into the training data, this site could be useful: http://textfiles.com/rpg/
 
 >  [A novelization of Planescape: Torment](http://discogenie.dyndns.org/planescape/) (written in first person, unfortunately).
 
@@ -129,5 +129,20 @@ Training on this would make the AI an expert at popular fictional universes. I i
     (5)  Ron Butlin, The Sound of My Voice
     (6)  Andy Weir, The Egg
     (7)  Mohsin Hamid, How to Get Filthy Rich in Rising Asia (could potentially work)
+    (8)  If on a winter's night a traveler (story with lots of 4th wall breaking)
+
+> Tails Gets Trolled
+
+> Slablands
+
+> Pessoa's "Book of Disquiet"
+
+    > Works from:
+    (1)  Nabokov
+    (2)  Michael Moorcock
+    (3)  Stanislaw Lem
+    (4)  Roger Zelazny
+    (5)  Robert E. Howard
+    (6)  Piers Anthony's The Incarnations of Immortality series
 
 > For scraping Reddit: the r/subsimulatorgpt2 guys did just that and there's also a big archive of millions of reddit posts I think they used for training that can be downloaded as a ".zip".
