@@ -20,7 +20,7 @@
 
 >The GitHub is public, meaning we can do whatever the fuck we want with it, especially when the software (GPT-2 model) that was used to build it is Open Source. 
 >
->And if the author ever puts a paywall (already has, the greedy mormon-jew), it will be up to you if you want to pirate it, the same if you wanted to donate to him.
+>And if the author ever puts a paywall (already has, the greedy one), it will be up to you if you want to pirate it, the same if you wanted to donate to him.
 > 
 >And if you really want to talk about the morality of piracy, go then and make a thread yourself about it, here we don't give a shit.
 
