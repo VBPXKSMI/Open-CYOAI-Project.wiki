@@ -35,7 +35,7 @@ Now then, let's go through some common errors and how to fix them.
 >
     5. "The AI just keeps repeating itself over and over and it won't listen to anything I tell it to do anymore!" (This one is extremely common and isn't really an error)
     
-    Okay so the AI keeps repeating words like it's super cursed or something. It's okay this is really easy to fix but doesn't always work. What you should do is /revert multiple times in a row I'd say about 3 or 4 times and then do something completely different. As an example if you were fighting a dragon and suddenly looping occured when you tried to kill it /revert a few times and then just type: You leave the dragon and head into the forest. To prevent this more in the first place don't ignore what the AI is telling you. If a character is telling you something and you don't care about what they said just start your prompt with: Ignore the person talking and do x. If you want more advice on how to stop the AI from doing stuff like this check out https://pastebin.com/BUcarvvv it has plenty of advice on the matter.
+    Okay so the AI keeps repeating words like it's super cursed or something. It's okay this is really easy to fix but doesn't always work. What you should do is /revert multiple times in a row I'd say about 3 or 4 times and then do something completely different. As an example if you were fighting a dragon and suddenly looping occured when you tried to kill it /revert a few times and then just type: You leave the dragon and head into the forest. To prevent this more in the first place don't ignore what the AI is telling you. If a character is telling you something and you don't care about what they said just start your prompt with: Ignore the person talking and do x. If you want more advice on how to stop the AI from doing stuff like this check out https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded it has plenty of advice on the matter.
 >
     6. "I keep disconnecting every x minutes! The colab didn't do this before, how do I make it stop?"
     
@@ -43,7 +43,7 @@ Now then, let's go through some common errors and how to fix them.
     
     In the meantime while they fix it currently the 1.0 version has been completely stable for me and hasn't disconnected once. If you have all the files already downloaded in your google drive you can just follow these steps and start playing right now:
     
-    1. Go to https://colab.research.google.com/github/OpenCYOAI/OpenCYOAI/blob/master/Old_Open_CYOAI_Colab.ipynb
+    1. Go to https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb
     2. Make a copy of the colab like you usually would.
     3. Run CELL 1 : Installing dependencies and mounting GDrive
     4. Run CELL 1 : Play
