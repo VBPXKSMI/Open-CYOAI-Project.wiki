@@ -6,7 +6,7 @@
 
    So a temperature of 0.4 with top_k of 20 will result in the AI considering only the top 20 words, then shifting probabilities to make the most likely (i.e. "stable") words even more likely to occur.
 
-   [Example on how temperature changes the AI](https://github.com/OpenCYOAI/OpenCYOAI/wiki/Example-on-how-temperature-changes-the-AI).
+   [Example on how temperature changes the AI](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Example-on-how-temperature-changes-the-AI).
 
 2) The values "generate_num" is the number of tokens the model produces after each action.
 "top_p" is kinda like top_k but instead of taking one of top N samples, it removes samples with probability less than some cut off value.
@@ -98,7 +98,7 @@ There are 2 ways to achieve that: an automatic and a manual one.
 (X) Automatic tweak code when starting the game:
 
 >This tweak allows you to set the values when you first run the game, so you don't have to keep going back and manually edit the source code.
->Just replace the block of old code (on your end) with the new one [here](https://github.com/OpenCYOAI/OpenCYOAI/wiki/Automatic-tweak-code-when-starting-the-game), in play.py.
+>Just replace the block of old code (on your end) with the new one [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Automatic-tweak-code-when-starting-the-game), in play.py.
 >It should look [like this](https://i.ibb.co/vVcwY10/1576056034833-tweak-for-different-temp-and-top-k-values-in-game.png).
 
 
@@ -151,4 +151,4 @@ There are 2 ways to achieve that: an automatic and a manual one.
 
 This shit is probably not necessary, not really sure what it does (probably a template of the finished product after tampering successfully with the top_k and temp values):
 
->[Properly indented play.py with the set temperature command](https://github.com/OpenCYOAI/OpenCYOAI/wiki/Properly-indented-play.py-with-the-set-temperature-command).
+>[Properly indented play.py with the set temperature command](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Properly-indented-play.py-with-the-set-temperature-command).
