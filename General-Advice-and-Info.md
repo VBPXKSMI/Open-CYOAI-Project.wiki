@@ -423,7 +423,7 @@
 >
 >Take note that this works better for the GPT-2 vanilla models (which don't do well with adventures), the fine-tuned models (like the one from the base game) won’t have the same degree of effect but they still should work somewhat.
 >
->Examples [here](https://github.com/OpenCYOAI/OpenCYOAI/wiki/Example-of-weeb-mode).
+>Examples [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Example-of-weeb-mode).
 
 ***
 
@@ -457,7 +457,7 @@
 ***
 
 >#### How do you make the game not look like absolute shit on a phone? (Colab version only)
->(X) [Easy mode](https://github.com/OpenCYOAI/OpenCYOAI/wiki/Guide-on-how-to-make-the-Colab-version-look-nice-on-mobile).
+>(X) [Easy mode](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Guide-on-how-to-make-the-Colab-version-look-nice-on-mobile).
 >
 >Or do this manually:
 >
