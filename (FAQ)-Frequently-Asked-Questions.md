@@ -1,5 +1,7 @@
 #### AI Dungeon Frequently Asked Questions (Actively Updated)
 
+#### If you prefer pastebin to github the FAQ is also located here: https://pastebin.com/PP3FQm4R
+
 #### A.What is AI Dungeon?
 A text adventure game where you can do literally whatever you want and the AI will respond and play Dungeon Master for  you.
 
