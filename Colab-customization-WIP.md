@@ -63,7 +63,8 @@ pre {
 </details>
 
 <hr><a id="first-things-first" /><details><summary><strong>First things first</strong></summary><hr>
-There are a few things to know before trying to customize the game render in Colab. Read this **CAREFULLY** if you don't want to be called a retard when you'll come whinning because you screwed up something explained here. Honestly, most of all the customization is quite easy, most of the lines speak for themselves, and after one or two try, you should be able to fully master it.
+
+There are a few things to know before trying to customize the game render in Colab. Read this **CAREFULLY** if you don't want to be called a retard when you'll come whining because you screwed up something explained here. Honestly, most of all the customization is quite easy, most of the lines speak for themselves, and after one or two try, you should be able to fully master it.
 
 1. You **must** do the changes **BEFORE** running the cell, not **WHILE** it's running.
 
@@ -71,23 +72,27 @@ There are a few things to know before trying to customize the game render in Col
 
 3. The customization code is clearly compartimented between `# --- OUTPUT CUSTOMIZATION ---` and `# --- END OF CUSTOMIZATION ---`. If you touch anything outside of this block, without knowing what your doing, and come crying "muh broken halp", you will be mocked. And you know how "gentle" we are.
 
-4. To activate a value, you need to remove the `//` at the beginning of the line value. To deactivate it, simply add `//` again at the line beginning. If the colors of the whole block change, it means you commented `html {`, `body {`, `#output-area .stdin-widget {`, `pre {` or a `}`. In that case, don't drooling retard panic, and simply ctrl+z until it goes back to normal.
+4. To activate a value, you need to remove the `//` at the beginning of the line value. To deactivate it, simply add `//` again at the line beginning. If the colors of the whole block changes, it means you commented or deleted something in `html {`, `body {`, `#output-area .stdin-widget {`, `pre {` or a `}`. In that case, don't drooling retard panic, and simply ctrl+z until it goes back to normal.
 
-5. Finally, the code have inline comments to quickref you. They are between `/*` and `*/`, like this: `/* This is an inline comment *//`. Those are supposed to always be green, and those are **NOT** supposed to be uncommented. They sometimes contains a link that you can ctrl+click to open it in a new tab.
+5. Finally, the code have inline comments to quickref you. They are between `/*` and `*/`, like this: `/* This is an inline comment */`. Those are supposed to always be green, and those are **NOT** supposed to be uncommented. They sometimes contains a link that you can ctrl+click to open it in a new tab.
 
 [Back to TOC](#table-of-contents)
 </details>
 
 <hr><a id="importing-fonts" /><details><summary><strong>Importing fonts</strong></summary><hr>
 
->```
+>```css
 >@import url('https://fonts.googleapis.com/css?family=Courgette&display=swap');
 >@import url('https://fonts.googleapis.com/css?family=Cute+Font&display=swap');
 >````
->````
+>````css
 >--font-render: 'Courgette', cursive;
 >--font-inputbox: 'Cute Font', cursive;
 >````
+>`//    font-family: var(--font-inputbox);`
+>
+>`//    font-family: var(--font-render);`
+
 The first thing you will notice, is that there are 2 imports. Actually, you can only use one, if you wish to use the same font in the game render and the inputbox. But if you want to use 2 different fonts, then you'll obviously need 2 imports. Let's begin by importing a font. To do so, go [there](https://fonts.google.com/). You will arrive on something like this:
 
 <details><summary>Website screenshot</summary><img src="https://i.ibb.co/s5LZQb0/googlefonts.jpg" /></details>
@@ -100,7 +105,7 @@ Now, expand the bar by clicking on it, and go in its "**CUSTOMIZE**" tab:
 
 <details><summary>Expanded bar screenshot</summary><img src="https://i.ibb.co/3fWxjBQ/customizefont.jpg" /></details>
 
-Make sure you select **at least** the `regular 400` and the `Latin` support. It's the mandatory default. You are free to also select the additional weight you might want to use. Now that you have selected the options you wish, go back to the "**EMBED**" tab, and go in `@import` sub-section. in the first grey cell, select and copy all that is between the `<style>` and `</style>` tags, like this:
+Make sure you select **at least** the `regular 400` (can also be just regular, or even normal, or even just the font name) and the `Latin` support. It's the mandatory default. You are free to also select the additional weights you might want to use. Now that you have selected the options you wish, go back to the "**EMBED**" tab, and go in `@import` sub-section. in the first grey cell, select and copy all that is between the `<style>` and `</style>` tags, like this:
 
 <details><summary>@import code screenshot</summary><img src="https://i.ibb.co/NYpS5S5/importhighlight.jpg" /></details>
 
@@ -112,27 +117,58 @@ becomes:
 
 `@import url('https://fonts.googleapis.com/css?family=Gelasio:400,500,600,700&display=swap');`
 
-The mast thing you need to do to finalize your import is to set the variable to fit the new font. On Google font, look the second grey cell:
+The last thing you need to do to finalize your import is to set the variables to fit the new font. On Google font, look the second grey cell:
 
 `font-family: 'Gelasio', serif;`
 
 Select and copy `'Gelasio', serif;` and paste it in the cell like this:
 
-`--font-render: 'Courgette', cursive;` becomes `--font-render: 'Gelasio', serif;` to change the game output font and
+`--font-render: 'Courgette', cursive;` becomes `--font-render: 'Gelasio', serif;` to change the game render font and
 
 `--font-inputbox: 'Cute Font', cursive;` becomes `--font-inputbox: 'Gelasio', serif;` to change the inputbox font.
 
-That's it, you have finished to import your font(s). To import a second font, deselect the first one on google fonts, then select another one and copy-paste again on the second `@import` line. We'll see in the next section how to activate the imported fonts, among other things.
+That's it, you have finished to import your font. To import a second font, deselect the first one on google fonts, then select another one and copy-paste again on the second `@import` line.
+
+You can now activate your newly imported font by uncommenting the related line:
+
+For the game render:
+
+`//    font-family: var(--font-render);` becomes `    font-family: var(--font-render);`
+
+And for the inputbox:
+
+`//    font-family: var(--font-inputbox);` becomes `    font-family: var(--font-inputbox);`
+
+You can run the cell to see your new font(s) in action!
 
 [Back to TOC](#table-of-contents)
 </details>
 
+<hr><a id="font-size-weight-and-line-height" /><details><summary><strong>Font size, weight, and line height</strong></summary><hr>
 
+>```css
+>//    font-size: 14px;
+>//    font-weight: 400;
+>//    line-height: 1.24;
+>```
 
+So, the previous part was a bit tedious, but rest assured it's the only one, the rest of the customization is pretty easy. Let's start with the most obvious, `font-size: 14px`. Of course, you need to remove `//` first to activate it, and same goes for all the other values.
 
-***
-#### Font size, weight, and line height
-***
+Just change the value `14` to the desired font size you want. You'll have to run the cell to see what it look like though. Here are a few font size to help you start:
+
+<img src="https://i.ibb.co/QXtxgPR/fontsize.jpg" alt="fontsize" border="0" />
+
+Ok, `font-size` is over, time to take a look at `font-weight.` OMG!! It's exactly the same principle, how lucky! there's one difference though, the increment. Actually, `font-weight` goes from 100 to 900 by increments of 100, meaning you can't set it to 368. It'll be 300 or 400. So it have only 9 possible values. The default font goes only to the "**bold**" state, but if you import a font containing different weight as seen in the previous part, you can achieve a "boldness" that suits your tastes!!
+
+The last one is `line-height`. As the name suggest, it defines the height of a line (no shit sherlock...), but the interesting thing is that by changing the lines height, you change the **vertical space** between lines! I haven't tested it much, but there's two pics of it in action. Feel free to experiment! As usual, activate by removing `//`.
+
+<details><summary>Default 1.24</summary><img src="https://i.ibb.co/cb4nwMV/lineheightdefault.jpg" /></details><details><summary>Set to 2.0</summary><img src="https://i.ibb.co/wdwPY3X/lineheight2-0.jpg" /></details>
+
+I love pictures, it's so easy to express something with them. Anyway, we're done for that section. The next one will be a bit long, but not difficult at all. See you there anon!!
+
+[Back to TOC](#table-of-contents)
+</details>
+
 
 ***
 #### Inputbox borders and width
