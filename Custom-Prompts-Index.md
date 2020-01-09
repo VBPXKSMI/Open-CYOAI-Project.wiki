@@ -15,31 +15,31 @@
 
 ================================================================
 
-[1.0 Useful info/advice section](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.0-Useful-info-for-having-a-good-time-and-not-bitching-about-the-AI) **(READ THIS FIRST)**
+[1.0 Useful info/advice section](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.0-Useful-info-for-having-a-good-time-and-not-bitching-about-the-AI) **(READ THIS FIRST)**
 
-[1.1 Particularly Interesting or Good Prompts](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.1-Particularly-Interesting-or-Good-Prompts)
+[1.1 Particularly Interesting or Good Prompts](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.1-Particularly-Interesting-or-Good-Prompts)
 
-[1.2 Space/Sci-fi Prompts](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.2-Space-and-Sci-fi-Prompts)
+[1.2 Space/Sci-fi Prompts](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.2-Space-and-Sci-fi-Prompts)
 
-[1.3 Fantasy Prompts](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.3-Fantasy-Prompts)
+[1.3 Fantasy Prompts](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.3-Fantasy-Prompts)
 
-[1.4 Ocean Prompts](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.4-Ocean-Prompts)
+[1.4 Ocean Prompts](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.4-Ocean-Prompts)
 
-[1.5 Historical Adventures](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.5-Historical-Adventures)
+[1.5 Historical Adventures](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.5-Historical-Adventures)
 
-[1.6 Historical RTS Prompts](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.6-Historical-RTS-Prompts)
+[1.6 Historical RTS Prompts](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.6-Historical-RTS-Prompts)
 
-[1.7 Urban/Modern/Meta](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.7-Urban,-Modern,-Meta)
+[1.7 Urban/Modern/Meta](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.7-Urban,-Modern,-Meta)
 
-[1.8 Existing Media](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.8-Existing-Media-(games,-movies,-books,-etc.-anything-not-original)) (games, movies, books, etc. anything not original)
+[1.8 Existing Media](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.8-Existing-Media-(games,-movies,-books,-etc.-anything-not-original)) (games, movies, books, etc. anything not original)
 
-- [1.8.1 Games](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.8.1-Games)
-- [1.8.2 Movies](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.8.2-Movies)
-- [1.8.3 Books](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.8.3-Books)
-- [1.8.4 Anime](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.8.4-Anime)
+- [1.8.1 Games](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.8.1-Games)
+- [1.8.2 Movies](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.8.2-Movies)
+- [1.8.3 Books](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.8.3-Books)
+- [1.8.4 Anime](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.8.4-Anime)
 
-[1.9 Just Porn](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.9-Just-Porn)
+[1.9 Just Porn](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.9-Just-Porn)
 
-[1.10 Weird/Retarded Shit](https://github.com/OpenCYOAI/OpenCYOAI/wiki/1.10-Weird,-Retarded-Shit)
+[1.10 Weird/Retarded Shit](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/1.10-Weird,-Retarded-Shit)
 
-[2.1 Errata](https://github.com/OpenCYOAI/OpenCYOAI/wiki/2.1-Errata-(Including-cutting-edge-of-Coomer-modifications)) (Including cutting edge of Coomer modifications)
+[2.1 Errata](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/2.1-Errata-(Including-cutting-edge-of-Coomer-modifications)) (Including cutting edge of Coomer modifications)
