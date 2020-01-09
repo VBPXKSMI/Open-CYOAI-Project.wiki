@@ -1,7 +1,7 @@
 [Home](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki)
 * [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
    * [Up to date Colab](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb)
-   * [Old Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI_Colab.ipynb)
+   * [Old Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb)
    * [Colab (Beta)](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/beta/Open_CYOAI_BETA.ipynb)
 * [Offline, local versions (requires a decent PC and some work to get going, but you get to have it forever while being easy to mod)](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Offline,-local-versions-(requires-a-decent-PC-and-some-work-to-get-going,-but-you-get-to-have-it-forever-while-being-easy-to-mod))
    * [How to install locally on Windows](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations))
