@@ -33,6 +33,6 @@ ADDON:
 
 It's for the Local Windows version + CPU, you can either copy the interesting bits or if you're brainlet just use the whole file I guess.
 
-[play.py](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/%22Context%22-Variable-Addon-play.py)
+[play.py](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Context-Variable-Addon-play.py)
 
-[story_manager.py](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/%22Context%22-Variable-Addon-story_manager.py)
+[story_manager.py](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Context-Variable-Addon-story_manager.py)
