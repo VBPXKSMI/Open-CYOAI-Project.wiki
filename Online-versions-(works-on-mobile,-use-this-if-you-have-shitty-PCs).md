@@ -24,7 +24,7 @@ GitHub forks of [thadunge2](https://github.com/thadunge2/AIDungeon) and [CloverA
 
 [To modify a fork, so that it can save directly into your PC](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/To-modify-a-fork,-so-that-it-can-save-directly-into-your-PC-(only-if-you-are-using-the-Colab)) (only if you are using the Colab).
 
-[To modify a fork, so that it can save directly into your PC but without play.py edits](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/To-modify-a-fork,-so-that-it-can-save-directly-into-your-PC-but-without-play.py-edits-(only-if-you-are-using-the-Colab)). 
+[To modify a fork, so that it can save directly into your PC but without play.py edits](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/To-modify-a-fork,-so-that-it-can-save-directly-into-your-PC-but-without-play.py-edits-(only-if-you-are-using-the-Colab)) (only if you are using the Colab). 
  
 [How to set up your own fork](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-set-up-your-own-fork-(not-tested,-but-should-work)) (not tested, but should work).
  
