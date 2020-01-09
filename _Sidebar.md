@@ -6,7 +6,7 @@
 * [Offline, local versions (requires a decent PC and some work to get going, but you get to have it forever while being easy to mod)](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Offline,-local-versions-(requires-a-decent-PC-and-some-work-to-get-going,-but-you-get-to-have-it-forever-while-being-easy-to-mod))
    * [How to install locally on Windows](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations))
    * [What is top_k, Temperature (temp) and top_p](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/A-quick-explanation-on-what-is-top_k,-temp-and-top_p)
-* [Custom Prompts Index](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/wiki/Custom-Prompts-Index)   
+* [Custom Prompts Index](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index)   
 * [Possible sites things to fine tune the AI with](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Possible-sites---things-to-fine-tune-the-AI-with)
    * [Trained models made by Anons](https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw)
    * [Vanilla GPT-2 models + 2 CYOA data](https://mega.nz/#F!U8QA0KCC!CY3GCnavOfNz18clY1lBgA)
