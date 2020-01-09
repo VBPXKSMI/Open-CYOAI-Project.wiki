@@ -24,7 +24,7 @@ A quick explanation on [what is top_k, Temperature (temp) and top_p](https://git
 
 [“Print” Command Fix](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/%E2%80%9CPrint%E2%80%9D-Command-Fix).
 
-[AI Dungeon 2 icon](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/AI-Dungeon-2-icon,-for-the-batch-that-plays-the-game), for the batch file that plays the game.
+[AI Dungeon 2 icon](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/AI-Dungeon-2-icon,-for-the-batch-file-that-plays-the-game), for the batch file that plays the game.
 
 [In-game Editor Addon](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/In-game-Editor-Addon).
 
@@ -32,4 +32,4 @@ A quick explanation on [what is top_k, Temperature (temp) and top_p](https://git
 
 [For if you would like your story to be narrated](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/For-if-you-would-like-your-story-to-be-narrated).
 
-[Reddit Mods](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Reddit-Mods-(not-tested,-probably-are-full-of-shit,-but-take-them-if-you-want)) (not tested, probably are full of shit, but take them if you want).
+[Reddit Mods](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/RedditNiggers-Mods-(not-tested,-probably-are-full-of-shit,-but-take-them-if-you-want)) (not tested, probably are full of shit, but take them if you want).
