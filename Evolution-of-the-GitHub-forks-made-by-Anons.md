@@ -29,9 +29,11 @@
 
 ================================================================
 
->[Kornilov1/Open CYOAI Project](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab) (Colab frontend that lets you use the different modded versions of the game, added a bunch of cells, guides and functionalities that makes the installing and playing experiences smother and easier) [13/12/19] 
+>[Kornilov1/Open CYOAI Project](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab) (Colab frontend that lets you use the different modded versions of the game, added a bunch of cells, guides and functionalities that makes the installing and playing experiences smother and easier) 
+>
+>(After some false flagging attacks, the related GitHub account got flagged, i.e. not available to the public. But the account was successfully unflagged and a change of account name was put in place, but no files or repository got changed.) Current account: [VBPXKSMI/Open CYOAI Project](https://github.com/VBPXKSMI/Open-CYOAI-Project) [13/12/19] 
 
->[thadunge2/AIDungeon](https://github.com/thadunge2/AIDungeon) (not a proper fork of vanilla, merged a bunch of mods and added new functions, see bellow and https://pastebin.com/Z8zbkb1z for changes) [12/12/19]
+>[thadunge2/AIDungeon](https://github.com/thadunge2/AIDungeon) (not a proper fork of vanilla, merged a bunch of mods and added new functions, see bellow and [this addon](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Context-Variable-Addon) for changes) [12/12/19]
 
 Changelog (as of writing this) of thadunge2 version:
 - Commented out cloud saving phone-home shit, only saves locally
@@ -71,5 +73,6 @@ Changelog (as of writing this) of CloverAnon version:
 
 
 ================================================================
-To access any of this GitHubs, you just have to add https://github.com/ before any of those to get the link. 
-Remember that you can use them, both for the Colab (online) and the Local (offline) versions, for instructions on how to do that: it's already included in the Colab version and for the Local one just go here and read: >https://pastebin.com/KH12Yq81
+
+To access any of this GitHubs, you just have to add https://github.com/ (before any of those accounts) to get the link. 
+Remember that you can use the forks both for the Colab (online) and the Local (offline) versions, for instructions on how to do that: it's already included in the Colab version and for the Local one just go [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)) and read the instructions.
