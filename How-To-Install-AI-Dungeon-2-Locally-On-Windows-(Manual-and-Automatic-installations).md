@@ -196,7 +196,7 @@ Then:
 
 7) Run the command "python play.py" and it should start the game
 
->#### To run the game easily after a manual install, do this:
+#### To run the game easily after a manual install, do this:
 >1) Make ".txt" file in the main folder.
 >
 >2) Type the command you use to run the game into the ".txt" file (python play.py) and save it.
