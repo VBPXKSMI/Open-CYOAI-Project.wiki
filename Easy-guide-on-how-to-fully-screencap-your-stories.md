@@ -24,7 +24,7 @@ There are 3 solutions to this problem:
    * Use a modded version (easy solution).
    * You will have to manually copy the text directly from the program (no printing) and add that to the text editor.
    * You will have to manually delete each extra "you"s with the text editor after printing.
-   * There could be one more possible solution (but I'm not sure at all if this is related, nor if this works, please report on this if you know) and that is using the [“Print” Command Fix](https://github.com/OpenCYOAI/OpenCYOAI/wiki/%E2%80%9CPrint%E2%80%9D-Command-Fix).
+   * There could be one more possible solution (but I'm not sure at all if this is related, nor if this works, please report on this if you know) and that is using the [“Print” Command Fix](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/%E2%80%9CPrint%E2%80%9D-Command-Fix).
 
 **3)** Edit the ".txt" file, deleting whatever you don't want to be shown in your screncap. 
 DON'T BE A NIGGER by adding shit that wasn't in your story in the first place. Believe me, people can tell when and if something feels forced. 
