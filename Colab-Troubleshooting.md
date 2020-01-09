@@ -39,16 +39,16 @@ Now then, let's go through some common errors and how to fix them.
 >
     6. "I keep disconnecting every x minutes! The colab didn't do this before, how do I make it stop?"
     
-    The absolute best thing you can do is fill out the form at the bottom of the pastebin and post it in the thread. The more information the devs have the faster they can figure out what is causing the constant disconnecting and fix it.
+    The absolute best thing you can do is fill out the form at the bottom of the pastebin and post it in the thread. While there is no known fix any and all information helps.
     
-    In the meantime while they fix it currently the 1.0 version has been completely stable for me and hasn't disconnected once. If you have all the files already downloaded in your google drive you can just follow these steps and start playing right now:
+    There is no fix known currently for this bug. The devs believe it's on Google's side completely and there is nothing we can do about it. It shouldn't actually make a difference but 1.0 is stable for some people. If you have all the files already downloaded in your google drive you can just switch to the 1.0 branch by following these steps:
     
     1. Go to https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb
     2. Make a copy of the colab like you usually would.
     3. Run CELL 1 : Installing dependencies and mounting GDrive
     4. Run CELL 1 : Play
     
-    After that it should run just fine.
+    After that it might run without disconnecting. Once again though it's all on Google so nothing we can do if it does.
 >
     7. "The 1.0 colab is giving me strange errors and isn't working even though I have all the files I should need in my google drive already!" (This is purely connected to step *6 ignore this if you aren't using 1.0 of the colab) 
     
@@ -88,4 +88,4 @@ Do you want to help test the newest version of the colab and help errors get fix
     Average time per response was: "X" seconds
     Played with code: 8 / 16 / 32 / 64 / print("Program Completed!")
 
-I will try to update this page with any new errors people run into if they get fixed and post the error and the solution. If you want to specifically mention an error so it can be added then mention Troubleshooting Page in your post so I can find it via Ctrl + F.
+I will try to update this page with any new errors people run into if they get fixed and post the error and the solution. If you want me to specifically add an error and solution to the page please submit an Issue and I'll try to add it in as soon as possible.
