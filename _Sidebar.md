@@ -1,4 +1,5 @@
 [Home](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki)
+* [(FAQ) Frequently Asked Questions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Alpha-(FAQ)-Frequently-Asked-Questions)
 * [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
    * [Up to date Colab](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb)
    * [Old Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb)
