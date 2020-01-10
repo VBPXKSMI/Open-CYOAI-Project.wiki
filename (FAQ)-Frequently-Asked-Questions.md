@@ -90,6 +90,7 @@ Not now and hopefully never. Please don't make one. We really don't need one. I 
  
 #### O.Which model is the best for smut?
 Absolutely not the pure smut trained one. No I am not joking or being sarcastic ignore that one it spews out pure nonsense. So far it seems the consensus is that the one trained on novels is the best. 
+
 Download link here: https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw!gttGFYqS
 
 Pytorch version for Clover here: https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA!1XYG3C7S
@@ -108,6 +109,10 @@ If it still doesn't work after you place it in the folder and try to run it when
 Regular Models: https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw
 
 Pytorch Converted Models: https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA
+
+Pytorch DF: https://mega.nz/#F!ww4A0IKK!mEAePh464lPfZcCYIB4Hkg
+DF is specifically for having sex with dragons. No idea what the difference between the two is but one anon said they
+liked the first one more.
  
 #### S.How do I make the Clover local version use CPU and not CUDA(GPU)?
 Open config.ini in notepad and change force-cpu = off to force-cpu = on
