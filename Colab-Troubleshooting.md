@@ -2,6 +2,8 @@ AI Dungeon 2 Cloveranon/Thadunge Colab Troubleshooting Advice
 
 First of all **this page is for the Colab only**. I don't know anything about playing it offline. If you want a guide on how to play cloveranon's version offline just go [here](https://github.com/cloveranon/Clover-Edition/blob/master/README.md) and watch the video.
 
+#### If you prefer pastebin to github you can read the same information here: https://pastebin.com/whBty9rQ
+
 Now then, let's go through some common errors and how to fix them.
 ***
 >#### 1. "I tried using the colab but it gives a fatal error saying model_v5 is missing!" This is a bug for Thadunge's version, cloveranon uses a completely different model now but I'll get to that later.
