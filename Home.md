@@ -75,6 +75,11 @@ Everything was made and based from the experiences and posts of many different A
 >
 >The game is possible since the AI was trained by the guys at "OpenAI" (those how created the GPT-2 models) with 40GB of English data scrapped from the internet, and then fine-tuned by the original author with 30MB of CYOA data to make the AI give you a game and not just be a glorified autocomplete machine.
 
+***
+
+>#### Ok, finally got the gist of it. But you mentioned models, data, training, fine-tuning and GPT-2. What the fuck are you talking about?
+>You shouldn't even bother understanding this yet, but in the next section you will be shown a briefing of the more technical terms. Read it if you want to know more.
+
 </details>
 
 ================================================================
