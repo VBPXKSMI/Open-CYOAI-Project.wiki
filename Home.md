@@ -71,7 +71,7 @@ Everything was made and based from the experiences and posts of many different A
 >
 >So it's like playing "D&D" ("Dungeon and Dragons") with yourself. 
 >
->Now for waifu fucking you can look at the ["Custom Propmts Index"](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index) page in this Wiki and see just how much porn you can do with the AI. So you can just fuck and rape things in your game. 
+>Now for waifu fucking you can look at the [Custom Prompts Index](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index) page in this Wiki and see just how much porn you can do with the AI. So you can just fuck and rape things in your game. 
 >
 >The game is possible since the AI was trained by the guys at "OpenAI" (those how created the GPT-2 models) with 40GB of English data scrapped from the internet, and then fine-tuned by the original author with 30MB of CYOA data to make the AI give you a game and not just be a glorified autocomplete machine.
 
