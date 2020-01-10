@@ -1,59 +1,10 @@
-<details><summary>quickref for copypaste while building the page</summary>
-
-```
-#-----------------------------
-# --- OUTPUT CUSTOMIZATION ---
-#-----------------------------
-# Remove the // at the beginning of a line to use said line.
-# You don't need 2 fonts, you can use the same in --font-render and --font-inputbox.
-display(HTML('''<style>
-/* Go to https://fonts.google.com/, pick a font by clicking + icon, and copy paste the @import tab code here, minus the <style> tag.*/
-@import url('https://fonts.googleapis.com/css?family=Courgette&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Cute+Font&display=swap');
-
-/* Put google font css line value here, minus the "font-family:" */
-html {
-    --font-render: 'Courgette', cursive; /* change this to set your imported render font in the css */
-    --font-inputbox: 'Cute Font', cursive; /* change this to set your imported inputbox font in the css */
-}
-/* This is the main render customization. Check the /* comments to use properly */
-/* hsl is Hue, Saturation, Light. Thanks to the Anon who point me that trick. */
-body {    
-//    background: hsl(0, 100%, 0%); /* Background color */
-//    color: hsl(0, 100%, 100%); /* Text color */
-//    font-size: 14px; /* Font size */
-//    font-weight: 400; /* 100 to 900, by increments of 100. 400 is "normal", less is thinner, more is bolder */
-//    line-height: 1.24; /* Vertical distance between lines, to simplify. */
-}
-
-/* This is the inputbox customization */
-/* hsl is Hue, Saturation, Light. Thanks to the Anon who point me that trick. */
-#output-area input.stdin-widget {
-    width: 90%; /* Inputbox width (relative) */
-//    background: hsl(0, 100%, 0%); /* Inputbox background color */
-//    border: 3px ridge hsl(0, 100%, 100%); /* Inputbox borders style. See https://css-tricks.com/almanac/properties/b/border/ to choose your border style */
-//    border-radius: 5px 20px 20px 5px; /* Curved corners. Values are top left, top right, bottom right, bottom left. */
-//    color: hsl(0, 100%, 100%); /* Inputbox text color */
-//    font-size: 14px; /* Inputbox font size. Changing this also changes the inputbox height accordingly. */
-//    font-weight: 400; /* 100 to 900, by increments of 100. 400 is "normal", less is thinner, more is bolder */
-//    font-family: var(--font-inputbox); /* Calling your inputbox font, no need to edit, just remove the first // to activate. */
-}
-pre {
-  white-space: pre-wrap; /* Wordwrapping, no need to edit */
-//  font-family: var(--font-render); /* Calling your render font, no need to edit, just remove the first // to activate */
-}
-</style>'''))
-#-----------------------------
-# --- END OF CUSTOMIZATION ---
-#-----------------------------
-```
-
-</details>
-
 ***
 # How to customize the game render in Colab
 ***
-<details><a id="table-of-contents" /><summary><strong>Table of contents</strong></summary><hr>
+
+<a id="table-of-contents" />
+
+<details><summary><strong>Table of contents</strong></summary><hr>
 
 + [First things first](#first-things-first)
 + [Importing fonts](#importing-fonts)
@@ -202,6 +153,29 @@ That's all for the inputbox border customization for now. The last thing we didn
 [Back to TOC](#table-of-contents)
 </details>
 
-***
-#### Playing with colors
-***
+<hr><a id="playing-with-colors" /><details><summary><strong>Playing with colors</strong><hr></summary>
+
+```css
+//    background: hsl(0, 100%, 0%);
+//    color: hsl(0, 100%, 100%);
+//    border: 3px ridge hsl(0, 100%, 100%);
+```
+This last helper will explain you the basics of the color customization within the colab. It's quite simple, and a simple tool will help you to get what you want. The colors use the hsl function, which is for _HUE_, _SATURATION_, and _LUMINOSITY_. The advantage of this formula is the ability to have a really precise control over the color you wish. Open [this tool](https://image-color.com/color-picker.html) in a new tab (screenshots come from there) and let's define each value.
+
+hsl(**_0_**, 100%, 100%); The first value goes from 0 to 360, by increments of 1. It's the base color.
+<details><summary>Top 0, bottom 360</summary><img src="https://i.ibb.co/V2TYtrn/spectrum.jpg" /></details>
+
+hsl(0, **_100%_**, 100%); The saturation. The more you go near 0, the more faint is the color.
+<details><summary>Top 100%, bottom 0%</summary><img src="https://i.ibb.co/Ks12J3Q/realsaturation.jpg" /></details>
+
+hsl(0, 100%, **_100%_**); The luminosity. It control the darkness of the color.
+<details><summary>Top 100%, bottom 0%</summary><img src="https://i.ibb.co/tm2jYzh/saturation.jpg" /></details>
+
+With that, you should understand how to select the exact tint you want to color anything in the game (backgrounds, inputbox borders and texts). Choose your color with the selector on the right, define it precisely with the main picker, and copy-paste the resulting values!
+
+<details><summary>These values</summary><img src="https://i.ibb.co/bHHmsXt/thiscode.jpg" /></details>
+
+This concludes the colab customization helper. If you still have a problem, you can open an issue [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/issues/new/choose) or ask in the thread.
+
+[Back to TOC](#table-of-contents)
+</details>
