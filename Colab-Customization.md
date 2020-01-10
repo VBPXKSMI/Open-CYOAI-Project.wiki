@@ -160,7 +160,7 @@ That's all for the inputbox border customization for now. The last thing we didn
 //    color: hsl(0, 100%, 100%);
 //    border: 3px ridge hsl(0, 100%, 100%);
 ```
-This last helper will explain you the basics of the color customization within the colab. It's quite simple, and a simple tool will help you to get what you want. The colors use the hsl function, which is for _HUE_, _SATURATION_, and _LUMINOSITY_. The advantage of this formula is the ability to have a really precise control over the color you wish. Open [this tool](https://image-color.com/color-picker.html) in a new tab (screenshots come from there) and let's define each value.
+This last helper will explain you the basics of the color customization within the Colab. It's quite simple, and a simple tool will help you to get what you want. The colors use the hsl function, which is for _HUE_, _SATURATION_, and _LUMINOSITY_. The advantage of this formula is the ability to have a really precise control over the color you wish. Open [this tool](https://image-color.com/color-picker.html) in a new tab (screenshots come from there) and let's define each value.
 
 hsl(**_0_**, 100%, 100%); The first value goes from 0 to 360, by increments of 1. It's the base color.
 <details><summary>Top 0, bottom 360</summary><img src="https://i.ibb.co/V2TYtrn/spectrum.jpg" /></details>
