@@ -58,8 +58,8 @@ pre {
 + [First things first](#first-things-first)
 + [Importing fonts](#importing-fonts)
 + [Font size, weight, and line height](#font-size-weight-and-line-height)
-+ [Playing with colors](#playing-with-colors)
 + [Inputbox borders and width](#inputbox-borders-and-width)
++ [Playing with colors](#playing-with-colors)
 </details>
 
 <hr><a id="first-things-first" /><details><summary><strong>First things first</strong></summary><hr>
@@ -169,10 +169,38 @@ I love pictures, it's so easy to express something with them. Anyway, we're done
 [Back to TOC](#table-of-contents)
 </details>
 
+<hr><a id="inputbox-borders-and-width" /><details><summary><strong>Inputbox borders and width</strong></summary><hr>
 
-***
-#### Inputbox borders and width
-***
+>```css
+>    width: 90%;
+>//    border: 3px ridge hsl(0, 100%, 100%);
+>//    border-radius: 5px 20px 20px 5px;
+>```
+
+Now we're going to talk about the inputbox borders customization. First thing, we will avoid talking about `hsl()` for now, since it concerns colors and have a dedicated section [here](#playing-with-colors). Now, let's examine what the `border:` parameter have. We notice a `3px` and a `ridge`. As always, activate by removing `//` at the beginning of the line.
+
+The `3px` is simply the thickness of the border. It grows quite fast with each increment of 1 though, you'll probably don't want to go 10 by 10.
+
+The `ridge` is actually the style of the border. There are a couple you can use to suit your tastes as depicted below. You can see them better by directly checking the source link provided. Just change `ridge` to whatever you like.
+
+<details><summary>Borders styles</summary><img src="https://i.ibb.co/4SytxZz/borderstype.jpg" /><br><a href="https://codepen.io/geoffgraham/pen/gxvKbQ" target="_blank">Source</a></details>
+
+The next value is `border-radius`, and its name is a bit misleading. It actually manages the **curvation** of the inputbox's **corners**. The values are in order **_TOP LEFT_**, **_TOP RIGHT_**, **_BOTTOM RIGHT_**, **_BOTTOM LEFT_**:
+
+```
+1---------2
+|         |
+4---------3
+```
+
+You can check [this page](https://css-tricks.com/almanac/properties/b/border-radius/) for a quick rundown on how it works, it also have a tool to test your desired values! How handy!
+
+The default values given in the cell, `5px 20px 20px 5px;` gives a D-shape to the inputbox. If you set one of the corners to be `0px`, that corner won't curve at all.
+
+That's all for the inputbox border customization for now. The last thing we didn't checked yet, `hsl()`, will be explained in the last part of this helper, so keep reading a bit.
+
+[Back to TOC](#table-of-contents)
+</details>
 
 ***
 #### Playing with colors
