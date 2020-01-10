@@ -1,7 +1,3 @@
-***
-# How to customize the game render in Colab
-***
-
 <a id="table-of-contents" />
 
 <details><summary><strong>Table of contents</strong></summary><hr>
