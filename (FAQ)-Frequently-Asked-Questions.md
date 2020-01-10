@@ -13,7 +13,10 @@ What part of literally anything don't you understand? You can fly into space and
 
  
 #### D.How do I start playing?
-Go here: https://github.com/OpenCYOAI/OpenCYOAI/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs) and pick a Colab of your choosing. If you can't choose just play this one: https://colab.research.google.com/github/OpenCYOAI/OpenCYOAI/blob/master/Open_CYOAI.ipynb
+Go here: https://github.com/OpenCYOAI/OpenCYOAI/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs) and pick a Colab of your choosing. 
+
+If you can't choose just play this one: https://colab.research.google.com/github/OpenCYOAI/OpenCYOAI/blob/master/Open_CYOAI.ipynb
+
 If you want to play the official version that's inferior but just works out of the box go here: https://play.aidungeon.io/
  
 #### E.Can I play it on my phone?
