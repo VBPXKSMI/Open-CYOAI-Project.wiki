@@ -16,6 +16,7 @@
 * [Colab Troubleshooting](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Colab-Troubleshooting)
 * [How to save your AI from becoming retarded](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded)
 * [How to make the Colab version look nice on mobile](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-Colab-version-look-nice-on-mobile)
+* [Colab Customization](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Colab-customization)
 * [How to make the AI display images related to the text](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-AI-display-images-related-to-the-text)
 * [Drawfag OC](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Drawfag-OC)
 * [View publicly saved stories in the Google Cloud](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/View-publicly-saved-stories-in-the-Google-Cloud)
