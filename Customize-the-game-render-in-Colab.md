@@ -1,6 +1,6 @@
 <a id="table-of-contents" />
 
-<details><summary><strong>Table of contents</strong></summary><hr>
+<hr><details><summary><strong>Table of contents</strong></summary><hr>
 
 + [First things first](#first-things-first)
 + [Importing fonts](#importing-fonts)
