@@ -19,13 +19,13 @@ There are a few things to know before trying to customize the game render in Col
 
 1. You **must** do the changes **BEFORE** running the cell, not **WHILE** it's running.
 
-2. If you wish to keep your changes, you **WILL HAVE TO** "save a copy in Drive". Otherwise, you'll lost your changes as soon as you refresh the page. And of course, you then run the game from your copy that have the changes.
+2. If you wish to keep your changes, you **WILL HAVE TO** "save a copy in Drive". Otherwise, you'll lost your changes as soon as you refresh the page. And of course, you then run the game from your copy that has the changes.
 
 3. The customization code is clearly compartimented between `# --- OUTPUT CUSTOMIZATION ---` and `# --- END OF CUSTOMIZATION ---`. If you touch anything outside of this block, without knowing what your doing, and come crying "muh broken halp", you will be mocked. And you know how "gentle" we are.
 
 4. To activate a value, you need to remove the `//` at the beginning of the line value. To deactivate it, simply add `//` again at the line beginning. If the colors of the whole block changes, it means you commented or deleted something in `html {`, `body {`, `#output-area .stdin-widget {`, `pre {` or a `}`. In that case, don't drooling retard panic, and simply ctrl+z until it goes back to normal.
 
-5. Finally, the code have inline comments to quickref you. They are between `/*` and `*/`, like this: `/* This is an inline comment */`. Those are supposed to always be green, and those are **NOT** supposed to be uncommented. They sometimes contains a link that you can ctrl+click to open it in a new tab.
+5. Finally, the code has inline comments to quickref you. They are between `/*` and `*/`, like this: `/* This is an inline comment */`. Those are supposed to always be green, and those are **NOT** supposed to be uncommented. They sometimes contains a link that you can ctrl+click to open it in a new tab.
 
 [Back to TOC](#table-of-contents)
 </details>
@@ -109,7 +109,7 @@ Just change the value `14` to the desired font size you want. You'll have to run
 
 <img src="https://i.ibb.co/QXtxgPR/fontsize.jpg" alt="fontsize" border="0" />
 
-Ok, `font-size` is over, time to take a look at `font-weight.` OMG!! It's exactly the same principle, how lucky! there's one difference though, the increment. Actually, `font-weight` goes from 100 to 900 by increments of 100, meaning you can't set it to 368. It'll be 300 or 400. So it have only 9 possible values. The default font goes only to the "**bold**" state, but if you import a font containing different weight as seen in the previous part, you can achieve a "boldness" that suits your tastes!!
+Ok, `font-size` is over, time to take a look at `font-weight.` OMG!! It's exactly the same principle, how lucky! there's one difference though, the increment. Actually, `font-weight` goes from 100 to 900 by increments of 100, meaning you can't set it to 368. It'll be 300 or 400. So it has only 9 possible values. The default font goes only to the "**bold**" state, but if you import a font containing different weight as seen in the previous part, you can achieve a "boldness" that suits your tastes!!
 
 The last one is `line-height`. As the name suggest, it defines the height of a line (no shit sherlock...), but the interesting thing is that by changing the lines height, you change the **vertical space** between lines! I haven't tested it much, but there's two pics of it in action. Feel free to experiment! As usual, activate by removing `//`.
 
@@ -128,7 +128,7 @@ I love pictures, it's so easy to express something with them. Anyway, we're done
 >//    border-radius: 5px 20px 20px 5px;
 >```
 
-Now we're going to talk about the inputbox borders customization. First thing, we will avoid talking about `hsl()` for now, since it concerns colors and have a dedicated section [here](#playing-with-colors). Now, let's examine what the `border:` parameter have. We notice a `3px` and a `ridge`. As always, activate by removing `//` at the beginning of the line.
+Now we're going to talk about the inputbox borders customization. First thing, we will avoid talking about `hsl()` for now, since it concerns colors and that has a dedicated section [here](#playing-with-colors). Now, let's examine what the `border:` parameter has. We notice a `3px` and a `ridge`. As always, activate by removing `//` at the beginning of the line.
 
 The `3px` is simply the thickness of the border. It grows quite fast with each increment of 1 though, you'll probably don't want to go 10 by 10.
 
@@ -144,7 +144,7 @@ The next value is `border-radius`, and its name is a bit misleading. It actually
 4---------3
 ```
 
-You can check [this page](https://css-tricks.com/almanac/properties/b/border-radius/) for a quick rundown on how it works, it also have a tool to test your desired values! How handy!
+You can check [this page](https://css-tricks.com/almanac/properties/b/border-radius/) for a quick rundown on how it works, it also has a tool to test your desired values! How handy!
 
 The default values given in the cell, `5px 20px 20px 5px;` gives a D-shape to the inputbox. If you set one of the corners to be `0px`, that corner won't curve at all.
 
