@@ -130,4 +130,4 @@ If you can't run Clover then you definitely can't run Thadunge or the official v
 There is no definitive answer for this yet but in my experience 0.2 temp and 0.8 top_p have led to better results than most settings I tried.
 
 #### W.This FAQ is missing a question I have and I swear it's important enough to be added! What do I do!?
-If you have a question and answer you seriously want added to this pastebin then submit an issue to the github and I'll add it as soon as I possibly can.
+If you have a question and answer you seriously want added to this page then submit an issue to the github and I'll add it as soon as I possibly can.
