@@ -129,7 +129,7 @@ If you can't run Clover then you definitely can't run Thadunge or the official v
 #### V.What is the best temp and top_p for smut?
 There is no definitive answer for this yet but in my experience 0.2 temp and 0.9 top_p have led to better results than most settings I tried.
 
-#### W.How do you turn off d20 in local Clover version?
+#### W.How do you turn off the d20 command in Clover?
 /set action-d20 off
 
 #### X.This FAQ is missing a question I have and I swear it's important enough to be added! What do I do!?
