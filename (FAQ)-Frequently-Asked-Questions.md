@@ -126,8 +126,11 @@ Does your computer have at least 8GB of VRAM available? Probably yes then. Other
 #### U.If my computer can't run Clover locally can it run Thadunge locally instead?
 If you can't run Clover then you definitely can't run Thadunge or the official version locally with GPU. However you can try running it with CPU but don't be surprised if the response times are a few minutes long at the minimum.
  
-#### V. What is the best temp and top_p for smut?
+#### V.What is the best temp and top_p for smut?
 There is no definitive answer for this yet but in my experience 0.2 temp and 0.9 top_p have led to better results than most settings I tried.
 
-#### W.This FAQ is missing a question I have and I swear it's important enough to be added! What do I do!?
+#### W.How do you turn off d20 in local Clover version?
+/set action-d20 off
+
+#### X.This FAQ is missing a question I have and I swear it's important enough to be added! What do I do!?
 If you have a question and answer you seriously want added to this page then submit an issue to the github and I'll add it as soon as I possibly can.
