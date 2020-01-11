@@ -1,85 +1,79 @@
 Welcome to the Open CYOAI Project wiki!
-
-Here you will find most info regarding AI Dungeon mods, how it functions, the different versions that exists, etc.
-
-Everything was made and based from the experiences and posts of many different Anons from 4chan.
-
+ 
+Here you will find most info regarding AI Dungeon 2 mods, how it functions, how to play, the different versions that exists, etc.
+ 
+Everything was made and based on the experiences and posts of many different anons from 4chan.
+ 
 ================================================================
-
+ 
 <details>
-<summary> About the game / Very basic info </summary>
-
+<summary> About the game / Basic info </summary>
+ 
 #
->#### What is this place where am I?
->You are inside the AI Dungeon 2 Wiki, specifically inside the "Starting Page and Basic Info" page.
-
+>#### What is this place? Where am I?
+>You are inside the AI Dungeon 2 wiki, more specifically the "Starting Page and Basic Info" page that will give you an overview of the game and its versions.
+ 
 ***
-
+ 
 >#### Ok, but what is this AI Dungeon thing?
->AI Dungeon 2 is a text based game where you play alongside an AI that acts as a dungeon master, and **YOU** are the player. Based on what you tell the AI to do, it will generate random (and not so random) stories, where you could roleplay as it was a classic "Dungeons and Dragons" and other similar roleplaying tabletop (or pen and paper) games you usually see on the /tg/ board.
+>AI Dungeon 2 is a text-based game where you, the player, play alongside an AI that acts as a dungeon master. Depending on what you tell the AI, it will generate random (and not so random) stories, which you can roleplay through with the AI as though it were a classic "Dungeons and Dragons" game, not dissimilar to other roleplaying tabletop/pen and paper games you usually see on /tg/.
+ 
+***
+ 
+>#### Great, but what is all of that supposed to mean?
+>Have you ever played an "RPG" (role playing game)? Like Final Fantasy or Dark Souls? No?
+>
+>Well, in those games you have your missions and quests, with the lore and story of the world already set in stone (by the developers of the game) and you, as the player, have a character to control in that world, following its rules while trying to complete your objectives, whatever they may be.
+>
+>Now, a dungeon master would be someone that is in charge of creating the missions, quests, lore, story, and rules that **YOU** would be playing with. This means that each time you play with a dungeon master everything could change depending on the whims of said person acting as the dungeon master.
+>
+>These games are usually (but not always) played with other people around a table (hence the "tabletop" moniker), inside a house/clubroom, and played using dice, with pen and paper to keep track of the results. This is generally done with a minimal amount of technology, lest they lose the low-tech, homey charm that generally attracts people to them in the first place. Hence, they're a separate and unique form of game compared to more typical digital RPGs.
+ 
+***
+ 
+>#### But if the point of tabletop games is playing in person with others, then why would I want to play with an AI?
+>Good question, so here's a few reasons.
+>
+>The potential, and fun, of this game is that **you control the story** while playing; the game is your restaurant, and the AI your maître d'. The AI will take your input, your story, and your ideas and run with them, hand-tailoring an experience built just for you, all in real-time and faster than any human dungeon master could ever hope to be. Nor do you have to handle the typical interpersonal affairs of a tabletop game: no waiting for people to all have free time, no being railroaded by a dungeon master caught up in their own grandiose stories, and no player drama to be dealing with.
+>
+>You can think of it like the difference between playing singleplayer vs multiplayer games: some people prefer the former, perhaps because they don't want to deal with people, or maybe they simply enjoy the games more when alone, but ultimately, they prefer a solo experience. In any case, both kinds of games are engaged and played with a different kind of mindset, but for those looking for that solo experience, this game is second to none in replicating the feel that classic tabletop games have to offer. Which is no small thing, given the near limitless potential and original creativity that the human mind can focus into interesting stories, but with its state-of-the-art AI and some of that special human ingenuity from you, dear reader, the game manages to do just that.
+ 
+***
+ 
+>#### Well, it's intriguing, but what can you do in the game?
+>Short answer: **anything you can dream up**.
+>
+>Long answer: the most important thing is that with this game you can potentially roleplay the settings of your dreams, be that living in a fantasy land, tending a farm with your family and living a comfy life, taking on the role of detective in the crime-ridden city of Chicago, or anything in between. It can't be overstated: anything can be done in this game so long as you have the imagination.
+>
+>Of course, to answer the question many of you probably have right now: **yes, you can also create stories featuring your waifu** in any capacity that you can think up, whether that's talking to her, living a life together, or straight up fucking her brain into mush (literally, if that's your thing).
+>
+>Which leads to one of the greater advantages that the AI has over human dungeon masters, and that is its **capacity to create remarkable stories that can cater to your most /d/egenerate fetishes or embarrassing desires**. What does that mean? That the AI is capable of creating not just believable erotic stories, but engrossing ones, all without having to deal with the awkward and erratic nature of trying to "ERP" with other people through the internet, chatrooms, or worst of all, real life.
+>
+>All of that culminates into a game that doesn't really fit into any single genre. Depending on what you want out of the game, it could be a fantasy game, a sci-fi game, a dating simulator, a (good) porn game, or whatever else you think up. **What kind of game it evolves into is entirely up to the player**, and that is one of its greatest strengths: **it gives you the freedom to dream and see it all come to life**.
+>
+>Now, how about we cut you free of that drudgery in normal games for something colorful, and see what this AI has to offer you?
+ 
+***
+ 
+>#### Alright, you've got my attention now. But how does this all work? Where's the catch?
+>Only catch is that like with any AI it can get confused by extended context, and it will require some patience before it spits out that masterpiece story you're looking for. But if that's not a dealbreaker for you, then it's easy to get started, and this Wiki will show you how to do that, tips for managing its shortcomings, and so much more.
 
 ***
 
->#### Wait, what is a dungeon master and those roleplaying tabletop (or pen and paper) games?
->Have you ever played an "RPG" (role playing game)? Like Final Fantasy or Dark Souls? 
+>#### That's great and all, but how does it *really* work?
+>Brainlet warning, the intricacies of AIs get complicated and math-heavy **fast**.
 >
->Well, in those games you have the missions, the quests, the lore of the world and the story already set in stone (by the ones that created the game) and you (as the player) have a character to play with in that world, following its rules and trying to complete the game.
+>But as a brief overview for those less mathematically inclined, the AI works off probabilities. You train it on an enormous amount (literally >40GB, or right about **350 million lines**) of text written by humans and it analyzes them to figure out what word comes next in any given sentence. Then you give it a prompt to start with, and it takes off with it.
 >
->Now, a dungeon master would be someone that is in charge of creating those missions, quests, lore of the world, story and rules that **YOU** are gonna play with. This means that each time you play with a dungeonmaster everything could change depending on the whims of said person acting as the dungeonmaster.
+>For instance, if you were to give it **"You live in the United States"** as a prompt, the next two words will probably be **"of America"** because those are what it's seen follow "United States" the most. Of course, such predictability goes against the very unpredictable nature of natural language, so the AI contains programming (a softmax function) to never have any given option always be the answer 100% of the time. This is to encourage more varied responses and prevent looping when it runs into a predictable or generic sequence of text.
 >
->This games are usually (but not always) played with people reunited alongside a table (where it gets the "tabletop" name from), inside a house (of one the members playing), and played using dice, pen and paper to keep track of the results (hence the other thing these games are known for). This is all done (usually) without using or playing with computers or online (because it usually erases everything that makes these kind of games, and how they are played, so unique) hence why they are a separated and unique kind of game.
-
+>As for the game's model itself, the default version is a 1558M (or -XL) GPT-2 model that was finetuned on 30MB of second person CYOA (choose your own adventure) texts on top of the ~40GB of general web texts it was initially trained on.
+ 
 ***
-
->#### Got it, but if playing with others in person is the point of tabletop games, what would be the point of playing with an AI?
->Good question, here are several reasons.
->
->The potential and the fun of this game is that **you don't have to deal** with real life people while playing, nor have to keep up with the drama that could entail (like the nonsensical whims of the dungeon master). Also, the generated stories are created way faster than any human dungeon master could do, and they are created **in real life time** almost instantly.
->
->Think of it like the difference in playing singleplayer vs multiplayer games, some people prefer the former either because they don't want to deal with people or they simply enjoy the games more while being alone. The games in both cases are engaged and played with a different kind of mindset in mind, and this game acts as one of the best replacements to the kind of feel classic tabletop games offer. Which is to say a lot as it is not that easy to replace the creativity an human has to create interesting stories right off the bat without being repetitive (this last bit being the main problem when you clear most videogames), but this game (and its AI) manages to do it anyway because its knowledge is so vast that it is very difficult to get it to become repetitive as long as you don't make it generate the same stories and input the same actions (and even then the results will vary, a lot).
-
-***
-
->#### Okay, I got what kind of game this is, but what can you do in game?
->Short answer: **anything**.
->
->Long answer: the most important and interesting things you can do in this game is that you could potentially role-play the settings of your dreams, be it living in a fantasy land, tending a farm with your family and living a comfy life, or role-playing as a detective in the crime ridden city of Chicago. **Anything** can be done in this game as long as you have imagination.
->
->Another thing that many are interested in, is that **you can also create stories featuring your waifu**, where either you can talk to her, live comfy lives, or straight out fuck her brains out (literally if you want). 
->
->Which leads to one of the greatest (if not the greatest) advantages the AI has over human dungeon masters, and that is its **capacity to create awesome porn stories that can cater to your most /d/egenerate fetishes**. What this means is that the AI is capable of creating good and believable "ERP" (erotic role playing) stories, without having to deal with the awkwardness that usually comes when you try to "ERP" with other people through the internet or chatrooms.
->
->All the above makes the game not fit in one single genre, it could be a fantasy game, an sci-fi game, a dating simulator, or even a (good) porn game. **Which kind of game it devolves into is entirely up to the player**, and that is one of its greatest strength.
-
-***
-
->#### Cool, pretty amazing actually. But how does it do it? The AI I mean, how does it actually work behind the scenes?
->The AI works off probabilities. You feed it tons and tons and tons (literally GB) of text written by a human and it analyzes them to see what words typically follow what. Then you give it a prompt to start with and it takes off with it.
->
->For instance, if you were to give it **"You live in the United States"** as a prompt, the next two words will probably be **"of America"** because those are what it's seen follow "United States" the most. Every once in a while it's programmed to pick a wildcard so that it doesn't just go off on a predictable path and start looping the most common words over and over again.
->
->The default model of the vanilla base game was trained on 30MB of CYOA (choose your own adventure) texts + what was already in the 1558M model (40GB of general data).
-
-***
-
->#### Okay, another way of explaining it to a brainlet like myself?
->It's simple:
->
->**YOU** can play the game with the AI to be a knight on a quest to kill a dragon. 
->
->You write your actions and the AI writes a story that goes along with the actions. 
->
->So it's like playing "D&D" ("Dungeon and Dragons") with yourself. 
->
->Now for waifu fucking you can look at the [Custom Prompts Index](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index) page in this Wiki and see just how much porn you can do with the AI. So you can just fuck and rape things in your game. 
->
->The game is possible since the AI was trained by the guys at "OpenAI" (those how created the GPT-2 models) with 40GB of English data scrapped from the internet, and then fine-tuned by the original author with 30MB of CYOA data to make the AI give you a game and not just be a glorified autocomplete machine.
-
-***
-
->#### Okay, finally got the gist of it. But you mentioned models, data, training, fine-tuning and GPT-2. What the fuck are you talking about?
->You shouldn't even bother understanding this yet, but in the next section you will be shown a briefing of the more technical terms. Read it if you want to know more.
-
+ 
+>#### Ok, I've got the gist. But you mentioned models, data, training, finetuning and GPT-2. What the fuck are you talking about?
+>As was said before, AIs are not simple, and transformer models (what GPT-2 is) are some of the more complex language models of there right now. Chances are you shouldn't bother too much with trying to figure it all out, but in the next section there'll be a briefing of the more technical terms. Consider it supplementary reading for those curious about the technicalities of the games, so read on if that sounds like you and you want to know more.
+ 
 </details>
-
+ 
 ================================================================
