@@ -67,11 +67,11 @@ Everything was made and based on the experiences and posts of many different ano
 >
 >For instance, if you were to give it **"You live in the United States"** as a prompt, the next two words will probably be **"of America"** because those are what it's seen follow "United States" the most. Of course, such predictability goes against the very unpredictable nature of natural language, so the AI contains programming (a softmax function) to never have any given option always be the answer 100% of the time. This is to encourage more varied responses and prevent looping when it runs into a predictable or generic sequence of text.
 >
->As for the game's model itself, the default version is a 1558M (or -XL) GPT-2 model that was finetuned on 30MB of second person CYOA (choose your own adventure) texts on top of the ~40GB of general web texts it was initially trained on.
+>As for the game's model itself, the default version is a 1558M (or -XL) GPT-2 model that was fine-tuned on 30MB of second person CYOA (choose your own adventure) data (texts) on top of the ~40GB of general web texts it was initially trained on.
  
 ***
  
->#### Ok, I've got the gist. But you mentioned models, data, training, finetuning and GPT-2. What the fuck are you talking about?
+>#### Ok, I've got the gist. But you mentioned models, data, training, fine-tuning and GPT-2. What the fuck are you talking about?
 >As was said before, AIs are not simple, and transformer models (what GPT-2 is) are some of the more complex language models of there right now. Chances are you shouldn't bother too much with trying to figure it all out, but in the next section there'll be a briefing of the more technical terms. Consider it supplementary reading for those curious about the technicalities of the games, so read on if that sounds like you and you want to know more.
  
 </details>
