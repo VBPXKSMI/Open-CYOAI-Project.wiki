@@ -13,9 +13,9 @@ What part of literally anything don't you understand? You can fly into space and
 
  
 #### D.How do I start playing?
-Go here: https://github.com/OpenCYOAI/OpenCYOAI/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs) and pick a Colab of your choosing. 
+Go here: https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs) and pick a Colab of your choosing. 
 
-If you can't choose just play this one: https://colab.research.google.com/github/OpenCYOAI/OpenCYOAI/blob/master/Open_CYOAI.ipynb
+If you can't choose just play this one: https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb
 
 If you want to play the official version that's inferior but just works out of the box go here: https://play.aidungeon.io/
  
@@ -26,7 +26,7 @@ https://github.com/OpenCYOAI/OpenCYOAI/wiki/How-to-make-the-Colab-version-look-n
  
 #### F.How do I play it locally on my PC?
 Check out this page for info on how to download it. You can do it manually or use the installers. We have two different kinds available currently:
-https://github.com/OpenCYOAI/OpenCYOAI/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)
+https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Offline,-local-versions-(requires-a-decent-PC-and-some-work-to-get-going,-but-you-get-to-have-it-forever-while-being-easy-to-mod)
  
 #### G.What is the difference between the official version and 4chan's versions?
  
@@ -55,9 +55,9 @@ Currently they pretty much have the same commands, Clover has a little more opti
 #### I.The Colab disconnected or I got some weird bug or error what do I do!?
 The Colab disconnecting is on Google not us, there's nothing we can do about it. If you want no disconnects then play locally. For any other errors or bugs check these links:
 
-For Colab Troubleshooting: https://github.com/OpenCYOAI/OpenCYOAI/wiki/Colab-Troubleshooting
+For Colab Troubleshooting: https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Colab-Troubleshooting
 
-For Local Troubleshooting(scroll down to quick troubleshooting): https://github.com/OpenCYOAI/OpenCYOAI/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)
+For Local Troubleshooting(check the quick troubleshooting tab): https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)
  
 If you don't find your error on the pages or the answer you're looking for post a screenshot of the error in the thread and ask for help.
  
@@ -75,18 +75,18 @@ A couple of those and the AI will take a hint. Use lots of different adjectives 
  
 #### K.Do you have any advice on how to make the AI not stupid? It just won't listen to me!
 Check out this page. It has a lot of helpful information in general on this:
-https://github.com/OpenCYOAI/OpenCYOAI/wiki/How-to-save-your-AI-from-becoming-retarded
+https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded
  
 #### L.I can't think of anything to write! Is there any custom prompts other people have posted that I can use?
 There are so many custom prompts. There is a smut section labeled just porn for those who only want smut ones. Check out this page:
-https://github.com/OpenCYOAI/OpenCYOAI/wiki/Custom-Prompts-Index
+https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index
  
 If you're too lazy to use the wiki here's the pastebin:
 https://pastebin.com/KD4yN2Gc
  
-#### M.What Wiki do you keep talking about? Do you have a link to it?
+#### M.What Wiki do you keep talking about? Do you have a link to it? (This is redundant if you're reading it on the wiki)
 How the heck did you get this far without having read the thread OP or seeing the wiki link once? Okay whatever here's the link to it:
-https://github.com/OpenCYOAI/OpenCYOAI/wiki
+https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki
  
 #### N. Is there a discord server?
 Not now and hopefully never. Please don't make one. We really don't need one. I promise you the threads are enough for us. We do not need one under any circumstances.
