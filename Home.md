@@ -18,7 +18,7 @@ Everything was made and based off the experiences and posts of countless differe
  
 ================================================================
 
-                                       Very brief summary
+                                         Very brief summary
 
 ================================================================
 
@@ -53,8 +53,6 @@ Everything was made and based off the experiences and posts of countless differe
 >* top_p close to 0 = less creative AI
 >
 >But just go with 0.9 (default) as top_p (because it is difficult to manage), and control randomness via temperature.
-
-***
 
 ================================================================
 
