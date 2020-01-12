@@ -189,7 +189,6 @@ Everything was made and based on the experiences and posts of many different ano
 ***
 
 >#### Well, that got confusing sometimes but I finally got it. Now, how would I go about using a different model for the game?
-You only have 3 options:
 >You only have 3 options:
 >- Training one yourself.
 >- Finetuning a pretrained one.
