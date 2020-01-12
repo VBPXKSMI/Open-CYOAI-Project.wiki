@@ -1,11 +1,73 @@
-Welcome to the Open CYOAI Project wiki!
+Welcome to the Open CYOAI Project Wiki!
  
 Here you will find most info regarding AI Dungeon 2 mods, how it functions, how to play, the different versions that exists, etc.
  
-Everything was made and based on the experiences and posts of many different anons from 4chan.
+Everything was made and based off the experiences and posts of countless different Anons from 4chan.
+
+================================================================
+
+>**DISCLAIMER**
+>
+>The pages contained in this Wiki may contain language and material that could be considered offensive/obscene/upsetting/insulting/disturbing to some people.
+>
+>The strong language used is not meant to insult or denigrate any particular person or group that may read the Wiki, nor are any references used to call out the reader meant to denigrate the related groups that are referenced. All language and interaction between the writer and the reader is meant as simply friendly banter, as well as to mock the lack of attention span or knowledge of the readers to push them to learn for themselves instead of being mocked constantly.
+>
+>The views and opinions expressed in this Wiki don't necessarily represent or reflect the views and opinions of those who own, maintain and contribute to this project, and are only relevant and/or meaningful in the context they are said as well as to serve the purpose reflected before/above.
+>
+>We are not responsible for the use or misuse of the content of this Wiki by the readers, who should use and read it at their own risk and be aware of the kind of content that may contained here.
  
 ================================================================
- 
+
+                                       Very brief summary
+
+================================================================
+
+>#### What is AI Dungeon?
+>AI Dungeon is an AI generated text-based adventure game with almost unlimited possibilities, where you can do literally whatever you want and the AI will respond and play Dungeon Master for you.
+
+***
+
+>#### How do I start playing?
+>[Go here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs)) and pick a Colab of your choosing. 
+>
+>If you can't choose, just play [this one](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb).
+>
+>If you want to play the official version that's inferior but just works out of the box [go here](https://play.aidungeon.io/).
+
+***
+
+>#### List with the most useful Wiki pages:
+>* [(FAQ) Frequently Asked Questions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/(FAQ)-Frequently-Asked-Questions).
+>* [What is top_k, Temperature (temp) and top_p](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/A-quick-explanation-on-what-is-top_k,-temp-and-top_p).
+>* [Custom Prompts Index](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index).
+>* [General Advice and Info](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/General-Advice-and-Info).
+>* [Colab Troubleshooting](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Colab-Troubleshooting).
+
+***
+
+>#### Briefing of the most useful values to alter, to change how the AI behaves (think of it like they are different game modes):
+>Temperature and top_p summary (you have to change them at the start of each new game in the modded versions):
+>* high temp - for asspulls.
+>* less temp - less random shit.
+>* top_p close to 1 = more random AI
+>* top_p close to 0 = less creative AI
+>
+>But just go with 0.9 (default) as top_p (because it is difficult to manage), and control randomness via temperature.
+
+***
+
+================================================================
+
+# READ THIS!!!
+
+Every single question you might have **IS ALREADY ANSWERED SOMEWHERE IN THE WIKI**.
+
+This "Starting Page" is intended to give you a briefing of the most basic info. So **READ THIS ENTIRE PAGE** faggot, or risk being ridiculed and told to fuck off in the threads.
+
+The following are expandable tabs where the info is "hidden", **click on them and read the info**.
+
+================================================================
+
 <details>
 <summary> About the game / Basic info </summary>
  
