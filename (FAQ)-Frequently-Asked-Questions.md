@@ -22,7 +22,7 @@ If you want to play the official version that's inferior but just works out of t
 #### E.Can I play it on my phone?
 Yep, passing by strangers can see just how much you wanted to drag a slime girl into your basement and do very naughty things to her.
 Just pick one of two links above. There's a section in the wiki for making the Colab verison look nice on mobile:
-https://github.com/OpenCYOAI/OpenCYOAI/wiki/How-to-make-the-Colab-version-look-nice-on-mobile
+https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-Colab-version-look-nice-on-mobile
  
 #### F.How do I play it locally on my PC?
 Check out this page for info on how to download it. You can do it manually or use the installers. We have two different kinds available currently:
