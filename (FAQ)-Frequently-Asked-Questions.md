@@ -9,15 +9,14 @@ A text adventure game where you can do literally whatever you want and the AI wi
 Yes, including that specific fetish you have that no one else has. It may take a bit more effort to coax the AI doing it but it's worth it.
 
 #### C.Can I go on fantasy adventures or is it only good for smut?
-What part of literally anything don't you understand? You can fly into space and become a dragon and fight the Starship Enterprise. Get creative with it!
+What part of literally anything don't you understand? You can fly into space and become a dragon and fight the Starship Enterprise. Get creative with it and make your own batshit insane stories!
 
- 
 #### D.How do I start playing?
-Go here: https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs) and pick a Colab of your choosing. 
+[Go here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs)) and pick a Colab of your choosing. 
 
-If you can't choose just play this one: https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb
+If you can't choose, just play [this one](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb).
 
-If you want to play the official version that's inferior but just works out of the box go here: https://play.aidungeon.io/
+If you want to play the official version that's inferior but just works out of the box [go here](https://play.aidungeon.io/).
  
 #### E.Can I play it on my phone?
 Yep, passing by strangers can see just how much you wanted to drag a slime girl into your basement and do very naughty things to her.
@@ -25,29 +24,28 @@ Just pick one of two links above. There's a section in the wiki for making the C
 https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-Colab-version-look-nice-on-mobile
  
 #### F.How do I play it locally on my PC?
-Check out this page for info on how to download it. You can do it manually or use the installers. We have two different kinds available currently:
-https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Offline,-local-versions-(requires-a-decent-PC-and-some-work-to-get-going,-but-you-get-to-have-it-forever-while-being-easy-to-mod)
+Check out [this page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Offline,-local-versions-(requires-a-decent-PC-and-some-work-to-get-going,-but-you-get-to-have-it-forever-while-being-easy-to-mod)) for info on how to download it. You can do it manually or use the installers. We have two different kinds available currently.
  
 #### G.What is the difference between the official version and 4chan's versions?
- 
-Here's a list showing differences between the official version and Clover:
+Here's a list showing **some** differences between the official version and 4chan modded versions:
 
-    1.Official version has no custom AI models.****
-    2.Official version runs worse because it doesn't use pytorch, so local running is less possible if possible at all. 
-    (Difference is huge, 8GB of VRAM for Clover to run locally vs 16GB of VRAM needed for the official version to run 
-     locally.)
-    3.Official version has no temperature or vocabulary control.
-    4.Official version has no repetition penalty system.
-    5.Official version saves all your stories to a public folder anyone can access.
-    6.Official version has no prompt retrying or altering.
-    7.Official version has no /remember command to add things for the AI to remember after the 8-12 response limit.
-    8.Official version doesn't scrape the pastebin for the hundred+ custom prompts we have compiled.
-    9.Official version doesn't have an ability for you to save your own custom prompts to use again at start.
-    10.Official version can't alter AI responses to keep it on track and provide more accurate future responses.
-    11.Official version is trying to remove sex and any other related lewd things.
+***
+
+>- Official version **has no custom AI models**.<br>
+>- Official version **runs worse locally** as it doesn't use PyTorch, so local running is less possible if possible at all (difference is huge, 6-8GB of VRAM for Clover Edition to run vs 12-16GB of VRAM needed for the official version).<br>
+>- Official version **has no temperature or vocabulary control**.<br>
+>- Official version **has no repetition penalty system**.<br>
+>- Official version **saves all your stories to a public folder** that anyone can access, or saves directly in the servers of the original author.<br>
+>- Official version **has no prompt retrying or altering**.<br>
+>- Official version **has no /remember command** to add things for the AI to remember after the 8-12 response limit.<br>
+>- Official version **doesn't have the hundred+ custom prompts** that we have compiled.<br>
+>- Official version **doesn't have an ability for you to save your own custom prompts** to use again at start.<br>
+>- Official version **can't alter AI responses** to keep it on track and provide more accurate future responses.<br>
+>- Official version **is trying to remove sex** and any other related lewd, or politically incorrect things.
+
+***
  
-Needless to say Clover and Thadunge's version are superior to the original official version when it comes to quality of life and running smoothly.
- 
+Needless to say Clover and Thadunge2's versions are superior to the original official version when it comes to quality of life and running smoothly. The web-based official version (where is currently hosted) suffers from all the previously stated points, except that it runs right out off the box.
  
 #### H.What is the difference between Clover and Thadunge?
 Currently they pretty much have the same commands, Clover has a little more optional functionality, like the suggested actions and d20 mode(which makes it so you attempt every action and can possibly fail them instead of just succeeding outright). Apparently the models are different enough between Clover and Thadunge so the AI gives different responses based on which one you're using. If you find you're dissatisfied with one version then try out the other one for a change of pace. Locally Clover is superior for only needing 8GB of VRAM to run locally vs 16GB of VRAM for Thadunge. It's also possible to only need 4GB of VRAM to run Clover locally depending on which custom model you use.
