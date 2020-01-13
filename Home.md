@@ -7,7 +7,7 @@ Everything in the Wiki was made and based off the experiences and posts of count
 ================================================================
 
 This page has 2 tables of contents:
-* The [first one](https://github.com/VBPXKSMI/Wiki-Test/wiki#introductory-contents) is intended for the newcomers to the game, and to get started.
+* The [first one](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki#introductory-contents) is intended for the newcomers to the game, and to get started.
 * The [second one]() is intended for the more experienced players, containing a more detailed list of the most useful pages in the Wiki.
 
   * **Protip**: The **sidebar** to your right is your friend, it lists the most useful pages in the same manner as the second table of contents. Use it to navigate through the Wiki with ease.
