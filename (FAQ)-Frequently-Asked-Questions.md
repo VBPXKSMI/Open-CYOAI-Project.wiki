@@ -94,7 +94,7 @@ Download link here: https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw!gttGFYqS
 Pytorch version for Clover here: https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA!1XYG3C7S
  
 #### P.What is a model?
-The most basic way of explaining it would be to say it's the text that the AI is fed to be trained on. It's the information the AI is drawing from to give you a response and get context for what you're telling it. As an example, the original is trained on a lot of choose your adventure text. So it knows what a dragon is and a wizard and a fireball ect.
+The most basic way of explaining it would be to say it's the text that the AI is fed to be trained on. It's the information the AI is drawing from to give you a response and get context for what you're telling it. As an example, the original is trained on a lot of choose your own adventure text. So it knows what a dragon is and a wizard and a fireball ect.
  
 #### Q.How do I install a model?
 Place the model you want into your models folder in your G-Drive or in your models folder in your local version and Thadunge or Clover will ask you when you start up if you want to use a different model.
