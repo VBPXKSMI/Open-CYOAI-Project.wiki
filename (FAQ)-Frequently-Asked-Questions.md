@@ -79,9 +79,6 @@ https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-bec
 There are so many custom prompts. There is a smut section labeled just porn for those who only want smut ones. Check out this page:
 https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index
  
-If you're too lazy to use the wiki here's the pastebin:
-https://pastebin.com/KD4yN2Gc
- 
 #### M.What Wiki do you keep talking about? Do you have a link to it? (This is redundant if you're reading it on the wiki)
 How the heck did you get this far without having read the thread OP or seeing the wiki link once? Okay whatever here's the link to it:
 https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki
