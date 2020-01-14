@@ -6,7 +6,7 @@
 A text adventure game where you can do literally whatever you want and the AI will respond and play Dungeon Master for  you.
 
 #### B.Can I do lewd stuff with it?
-Yes, including that specific fetish you have that no one else has. It may take a bit more effort to coax the AI doing it but it's worth it.
+Yes, including that specific fetish you have that no one else has. It may take a bit more effort to coax the AI into doing it but it's worth it.
 
 #### C.Can I go on fantasy adventures or is it only good for smut?
 What part of literally anything don't you understand? You can fly into space and become a dragon and fight the Starship Enterprise. Get creative with it and make your own batshit insane stories!
