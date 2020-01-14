@@ -98,8 +98,11 @@ The most basic way of explaining it would be to say it's the text that the AI is
  
 #### Q.How do I install a model?
 Place the model you want into your models folder in your G-Drive or in your models folder in your local version and Thadunge or Clover will ask you when you start up if you want to use a different model.
+
 For Thadunge it's AI Dungeon>Generator>gpt2>models
+
 For Clover it's Clover-Edition>Models
+
 If it still doesn't work after you place it in the folder and try to run it when prompted then do like pointed out earlier and take a screenshot and post it in the thread don't just show up whining about how it doesn't work for some reason.
  
 #### R.Where can I download all of the custom models/where are they uploaded to?
