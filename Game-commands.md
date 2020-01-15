@@ -31,7 +31,9 @@ This takes back the last action you just did and goes back 1 turn in the story.
 ## Thadunge and Clover Commands:
 
 #### Insert ! before any starting sentence to insert it directly into the story. 
-Example: !You look at the back of Ganondorf's hand and see a golden triangle on it. You gasp as you realize he holds the triforce of power.
+Example: !The dragon swoops down and eats one of the orcs before flying away.
+
+Example 2: !You look at the back of Ganondorf's hand and see a golden triangle on it. You gasp as you realize he holds the triforce of power.
 
 #### /revert 
 This takes back the last action you just did and goes back 1 turn in the story.
