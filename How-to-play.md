@@ -10,7 +10,7 @@ After reading that hefty introduction in the previous sections, you may be wonde
 
 As a summary of what will come, this are the ways to play the game:
 
-* [Colab]()
+* [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
