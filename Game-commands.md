@@ -41,7 +41,7 @@ This is the equivalent of you typing /revert and then typing the same thing you 
 Quits the game and saves.
 
 #### /restart 
-Starts the same game over but your prompt and temp/top_p/top_k settings are still the same.
+Starts the same game over but your prompt and temp/top_p/top_k settings are still the same. If you're using Thadunge it will also remember whatever you told the AI to remember when using /remember.
 
 #### /print 
 Shows the story so far without including any commands you input during it. Great for taking screenshots.
@@ -60,7 +60,7 @@ Changes the AI's top_p. Default is 0.9. Might as well also be how random the AI 
 ## Thadunge Only Commands:
 
 #### /alter 
-This let's you change the last thing the AI said. Example: You enter the forest and see a giant tree. You begin to climb the tree and stand on one of it's branches to check on your surroundings. Okay so I just said enter the forest I did NOT say climb a tree so let's /revert and choose 1)Remove a sentence. and just remove the bits about climbing the tree. The tree can stay for all I care I just want my actions to be my own.
+This let's you change the last thing the AI said. Example: You enter the forest and see a giant tree. You begin to climb the tree and stand on one of it's branches to check on your surroundings. Okay so I just said enter the forest I did NOT say climb a tree so let's /revert and choose 1)Remove a sentence. and just remove the bits about climbing the tree. The tree can stay for all I care I just want my actions to be my own. You can also edit the starting prompt of your story with this command.
 
 #### /reset 
 Ends the current game completely while saving it and starting fresh so you can enter a new prompt/choose a new starting prompt.
