@@ -101,9 +101,9 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >* Play through the (inferior) official version website.
 >* Or pray to God to improve your luck.
 >
->**Take note** that other important influencing factors may be anything that coulb be interfering with your internet connection, even if for a fraction of a second, like:
+>**Take note** that other important influencing factors may be anything that could be interfering with your internet connection, even if for a fraction of a second, like by:
 >* Using a VPN.
->* Using Wifi instead of Ethernet.
+>* Using Wifi, instead of Ethernet.
 >
 >Other minor influencing factors include (ranked from how **likely** they may be related to the bug):
 >* Switching between tabs too frequently (i.e. switching between the Colab tab in and out while waiting for an AI response) (**Quite likely**).
