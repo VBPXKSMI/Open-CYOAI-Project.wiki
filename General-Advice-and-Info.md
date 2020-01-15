@@ -441,49 +441,6 @@
 
 ***
 
->#### What does running a cell mean and how do I do it? (Colab version only)
->There's little play button in the top left corner of the little blocks, the blocks are the cells, you click that button to run them. Only run one at a time and wait for it to finish. They have a “play symbol” next to them, so you can easily see them. Keep an eye on them, some of them prompt you with questions and won't continue running until you respond.
-
-***
-
->#### I got kicked out of Colab for using it for too much time, when can I go back in? (Colab version only)
->Just make a new google account. Or make sure to exit completely out of Colab and wait for a while (like between 1-3 hours).
-
-***
-
->#### I’m using the Colab version and my game cell keeps crashing when "ping" is active and the AI posts a new response.
->Ping doesn't work in Colab. Turn it off.
-
-***
-
->#### How do you make the game not look like absolute shit on a phone? (Colab version only)
->(X) [Easy mode](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Guide-on-how-to-make-the-Colab-version-look-nice-on-mobile).
->
->Or do this manually:
->
->1) Copy the notebook to your Google Drive
->
->2) On your desktop, reduce MaxHeight to ~"400" so the cell stays within the window (you can't do this on mobile because the code editor is fucking broken)
->
->3) Load your custom notebook on your phone
->
->4) put phone in landscape
->
->5) Run the modules
->
->6) Tap the last cell so the options in the top right show up
->
->7) Press the three dots
->
->8) Press "view output fullscreen"
-
-***
-
->#### Is there's a way to shrink or increase the cell output font size? (Colab version only) (Already fixed)
->Yes, [follow this](https://i.ibb.co/x8mnCmQ/increase-the-cell-output-font-size.png).
-
-***
-
 >#### - BE THOROUGH:
 >If making a custom prompt, be as detailed as you can, include a name, location, and general goal with as many key words of what you want the AI to recognize.  Use as many descriptive keywords as you can, like nazi, Germany, war, etc. The AI won't remember WHAT you said about those subjects but it will remember that you wanted to talk about those subjects and will lean towards information it has regarding those words.
 >
@@ -573,11 +530,6 @@
 
 >#### The AI is a bit too difficult to control, it doesn’t seem like a proper game.
 >It helps if you treat the game as a lucid dream simulation and guide the AI with your posts like you would control a dream with your mind.
-
-***
-
->#### Why is AI dungeon so slow/resource intensive when it's just a text based game?
->You're not running a text game, you're running an AI brain with that RAM. You are using state of the art natural language processing neural network, meaning that it works IRL time with no scripted actions. Don’t be surprised if it doesn’t run on your GTX 960.
 
 ***
 
