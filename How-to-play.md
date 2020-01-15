@@ -1,0 +1,167 @@
+# Brief intro
+
+================================================================
+
+This page will tell you where and how to starting playing. It **will not** explain how to play in game nor cover any other unrelated topic.
+
+================================================================
+
+After reading that hefty introduction in the previous sections, you may be wondering where the hell the play button is located. Well, luckily for you, this page will spell out that, and clear a few things about the different versions of the game along the way.
+
+As a summary of what will come, this are the ways to play the game:
+
+* [Colab]()
+  * Latest up-to-date version
+  * Beta version
+  * Old "stable" version
+* Local PC installation
+  * For the base game and thadunge2 modded version
+  * For Clover Edition
+* Official website
+* Android and IOS ports
+
+================================================================
+
+It's recommended to **read the entire page**, to have a clear understanding of the main core issue of any game, i.e. how to start playing it first.
+
+================================================================
+
+## Colab
+>#### Fucking finally, I was wondering when would I be able to play the game. Lets start in the order you listed the summary, what is a "Colab"?
+>Colab is a short term for "Colaboratory", it is a plattform created and owned by Google to serve as a tool to further interests in researching, testing and developing machine learning. It's a Jupyter notebook environment where everything runs on Google's servers (AKA Google Cloud) through either GPUs or TPUs.
+>
+>Thankfully, Colab its entirely free to use, as Google lends its spare servers to be used until they are needed elsewhere (like to suply the needs of a paying customer), although this last part will be explained later. 
+>
+>Cause Colab is free to use, it serves as the ideal frontend to play a game as resource intensive as AI Dungeon, reason why we use it.
+
+***
+
+>#### So, we are using Google high performance hardware to play a game for free? Isn't that illegal/risky?
+>Morals aside (who cares about that?), there is no harm done as Google only lends you their spare hardware, so they wouldn't be using it anyway. Not to mention that there is nothing illegal about using it in the first place.
+>
+>But more importantly, Colab has allowed thousands of people to play the games without needing very expensive hardware. In doing so, many got interested in something they may have previously never heard about: machine learning, the main intend of Colab, i.e. disseminating machine learning education and research.
+>
+>Overall, using Colab to play the game has been more sucessful in bringing new minds into machine learning research than any ammount of propaganda Google may have used. So again, no harm done there either.
+
+***
+
+>#### Ok, seems using Colab isn't that bad but why isn't the original author using it for his game then? It's free isn't it?
+>As a matter of fact, Colab was originally how you could play the game (the only one also), but due to the author deciding (quite quickly) to start a bussiness out of the game, Google stepped in and told him they wouldn't tolerate anyone from profitting for theirs hardware for free, so he (the original author) had to set up servers of his own (AKA rented from third parties) to host his game.
+>
+>As this is an Open Source project, there is no profitting, so we are allowed to still use Colab to play the game, while the original author is not.
+
+***
+
+>#### You mentioned it before, why is AI dungeon so slow/resource intensive when it's just a text based game?
+>You're not running a text game, you're running an AI brain with the RAM you use. You are using state-of-the-art natural language processing neural network, meaning that it works IRL time with no scripted actions. You shouldn't be surprised if it ddidn't run on your GTX 960. Think of it like playing in an "open world" game, just that everything in not scripted already, and instead of graphics there are just texts.
+>
+>The base game requires **at least** 16GB of **RAM** or 12GB of **VRAM** at least just to get it running, so very few people have that kind of expensive hardware, unless you were a researcher or a developer yourself. Thankfully, this requirements were halved thanks to Anons works in Clover Edition, but it's still hardware that not everyone's have (specially if you are from a third world country).
+>
+>In other words, **the most easily available way to play the game is through Colab** as the hardware needed is already provided by Google themselves to you the player.
+
+***
+
+>#### So you are telling me that the most demanding game on the market right now is a text-based game? We have gone full-circle.
+>Effectively, think of this game in terms of what Zork was for his era and how it influenced the entire industry that came afterwards. This game is not different to that as it will probably mark the beggining of a new era for videogames, the next step would be transition to full graphics AI powered games but that will take many more years (probably decades), and ridiculy powerful hardware to run them.
+
+***
+
+>#### Very well, but enough of info, I want links and I want them now.
+>Patience is a virtue that you don't seem to have but here they will be covered.<br> 
+>Take note that they are all hosted in this repository (if you didn't noticed it before, this repository contains more than just the Wiki):
+
+| Up to date Colab | Beta Colab | Old Colab |
+| :---: | :---: | :---: |
+| <img width="64" src="https://user-images.githubusercontent.com/58800629/72467910-ba769600-37ba-11ea-8dfb-af80142d6fc3.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72467894-b0549780-37ba-11ea-9846-a6784470ed8f.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72468024-fe699b00-37ba-11ea-9bd1-e2fc34e0d914.png"> |
+| [Latest](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb) | [Beta](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/beta/Open_CYOAI_BETA.ipynb) | [Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb) |
+| This is the Colab in the master branch, meaning is the one that is intended to be played by most, as it has gone out of Beta development, thus being polished and as bug free as possible. Is fairly easy to use as it is pretty straightfoward to get it running. Some Anons report having disconnects sometimes while using it, but otherwise it is pretty stable. | This is the Colab in the Beta branch, meaning bugs are to be expected as what is done here is mostly experimental and awaiting for feedback and tests before going into the master branch (which could take a while). This also means that, if you used it, you would have access to the new features before everyone else, while also providing the much needed feedback and helping the project in the process. So feel free to use it at your leisure and don't forget to give your feedback in the threads. | This is an old version of the Colab that is supposed to be used only when you encounter the disconnect bug too usually, as apparently it is more "stable" as reported by some Anons, but this might just be confirmation bias / placebo effect, so judge by yourself. Do note that it requires a few more steps to get it running (nothing too difficult really) but the main problem with it is that it's not getting updated actively anymore, so bugs may be encountered and new features may not be included on it. Otherwise it can be used with no problems. |
+
+>With this, you can proceed to play the game by just going there and reading the fairly short guides inside.
+>
+>Now, for the next section...
+
+***
+
+>#### Wait a minute! You just say something about a "disconnect bug", what the is that?
+>The disconnect bug is (as you can infere) when your Colab gets disconnected suddenly by no apparent reason.
+>
+>The main reason for why this happens is that Google kicks you out of their servers either as a preemption measure to avoid abuse of their servers (for more details see [here](https://cloud.google.com/compute/docs/instances/preemptible)), or to give their hardware to the actual paying users thus making that free hardware not available to you anymore.
+>
+>A summary would be this:
+>* Colab is owned by Google, who lets you use some leftover TPUs and GPUs of them to run things on the Colab.
+>* But Google isn’t too stupid, so they limit your free usage by disconnecting you from their network at certain times of the day.
+>* Which times are those, nobody knows as they are not disclosed, but they seem to depend on which region the servers are located (most if not all are US based) and which time of the day it is, so your random encounters with the disconnect bug will depend entirely on your luck and which server you were put on and which time of the day you play in.
+>* This is also the reason why some never encounter the bug but some do, i.e. while some play and are being assigned to servers that never shutdown people, others aren’t so lucky. This is also correlated with the sudden increase of bug reports at certain times of the day.
+>
+>So your available options are to either:
+>* Play at other times of the day.
+>* Use the local installs if you have the hardware.
+>* Use the supposedly "stable" [Old Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb)
+>* Pay Google for a private server.
+>* Play through the (inferior) official version website.
+>* Or pray to God to improve your luck.
+>
+>**Take note** that other important influencing factors may be anything that coulb be interfering with your internet connection, even if for a fraction of a second, like:
+>* Using a VPN.
+>* Using Wifi instead of Ethernet.
+>
+>Other minor influencing factors include (ranked from how **likely** they may be related to the bug):
+>* Switching between tabs too frequently (i.e. switching between the Colab tab in and out while waiting for an AI response) (**Quite likely**).
+>* Letting the Colab tab iddle for way too long (i.e. not inputing any new prompts or clicking on the page itself) (**Quite likely**).
+>* Which browser you use (**Not very likely**).
+
+***
+
+>#### There are other things I have doubts about. What does running a cell mean and how do I do it?
+>There's little play button in the top left corner of the little blocks, the blocks are the cells, you click that button to run them. Only run one at a time and wait for it to finish. They have a “play symbol” next to them, so you can easily see them. Also keep an eye on them, because some of them prompt you with questions and won't continue running until you respond.
+
+***
+
+>#### Another one, I got kicked out of Colab for using it for too much time, when can I go back in?
+>This issue shouldn't be connected to the disconnect bug, and it's entirely possible to happen to people that use Colab for too long sessions.<br> 
+>To bypass it you can just make a new Google account and logging with it. Or make sure to completely exit out of Colab and wait for a while (like between 1-3 hours).
+
+***
+
+>#### A bug this time, I’m using the Colab and my game cell keeps crashing when "ping" is active and the AI post a new response. What do?
+>Ping doesn't work in Colab (or any other sound system at the moment). So turn it off.
+
+***
+
+>#### How do I make the game not look like absolute shit if I'm playing on a phone?
+>* [Easy mode](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Guide-on-how-to-make-the-Colab-version-look-nice-on-mobile).
+>
+>Or do this manually:
+>
+>1) Copy the notebook to your Google Drive
+>
+>2) On your desktop, reduce MaxHeight to ~"400" so the cell stays within the window (you can't do this on mobile because the code editor is fucking broken)
+>
+>3) Load your custom notebook on your phone
+>
+>4) Put phone in landscape
+>
+>5) Run the modules
+>
+>6) Tap the last cell so the options in the top right show up
+>
+>7) Press the three dots
+>
+>8) Press "view output fullscreen"
+
+***
+
+>#### Is there a way to shrink or increase the cell output font size?
+>Yes, [follow this](https://i.ibb.co/x8mnCmQ/increase-the-cell-output-font-size.png).
+>
+>Or you can try a new and better customization feature recently developed [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Customize-the-game-render-in-Colab). A better and easier way customizator is in the works at the moment, so make sure to pay attention to the Beta for when that feature comes out.
+
+***
+
+>#### Ok, that should be enough. Got anything else you want to tell me?
+>You can go to the [Colab Troubleshooting](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Colab-Troubleshooting) page if you have more doubts/problems.
+>
+>Now, if you finally don't have any more questions, lets proceed with the next section dealing with the local installs.
+
+================================================================
+
