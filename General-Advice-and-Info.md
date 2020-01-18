@@ -50,33 +50,6 @@
 
 ***
 
->#### Any reason not to use the official version?
->Yes.
->
->Aside from code optimization, in Colab, if you use thadunge2 fork it has extra commands that make the game much better. Most notably "/context" and "/alter".
->
->Those allow you to make or edit some text that the AI remembers forever, and to change parts of the AI response to your lasts inputs, respectively.
->
->If you run on your own machine, CloverAnon fork has even more code optimizations, and some neat visual upgrades. But it doesn't currently have all the thadunge2 commands.
->
->Both unofficial forks remove censoring, and the game's function that saves your stories to a Google database (no joke) by default.
-
-***
-
->#### So thadunge2 or CloverAnon repository?
->thadunge2 accepts every pull request people send him, so it has more features but it breaks from time to time.
->
->Clover has colors, more prompts (scrapped from the “Custom Prompts” Wiki page) and can be run offline with only 8GB of VRAM (half of the one needed to run the base game).
->
->
->tl;dr
->
->thadunge2 if on Colab or you want better commands.
->
->CloverAnon if you run locally and want more compressed models and 1337 visuals.
-
-***
-
 >#### When using a custom prompt, it asks me for a "story context" and then a "starting prompt", what do I do? (Only if you are playing a moddified game version with "context" enabled)
 >Context: Things permanently remembered by the program as the story advances. Things like your name, backstory, relationships, items you have, fetishes, and so on.
 >
@@ -429,15 +402,6 @@
 
 >#### How do I easily find the AI Dungeon thread in the catalog?
 >Just "Ctrl + G" with "AI D" and you should get it.
-
-***
-
->#### Why do Anons hate (((HIM)))?
->As soon as the game got sort of popular (meaning since Day 1) he immediately launched a Patreon and rebuilt his website to beg for money under false pretenses ("it costs $62,000 a month for our servers to run this game!") and made promises he literally can't deliver on. It's obvious he's gone into full grifter mode to scam normalfags and retards into paying him an AI researcher's salary as a college undergrad.
->
->It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.
->
->Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
 
 ***
 
