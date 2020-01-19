@@ -14,7 +14,7 @@ As a summary of what will come (as well as quick links to the main sections on t
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
-* [Local PC installation]()
+* [Local PC installation](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#ok-so-how-i-go-about-installing-them)
   * Base game and thadunge2 modded version
   * Clover Edition
 * Official versions (from the original author)
