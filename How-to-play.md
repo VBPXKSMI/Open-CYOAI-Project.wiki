@@ -8,17 +8,18 @@ This page will tell you where and how to starting playing. It **will not** expla
 
 After reading that hefty introduction in the previous sections, you may be wondering where the hell the play button is located. Well, luckily for you, this page will spell out that, and clear a few things about the different versions of the game along the way.
 
-As a summary of what will come, this are the ways to play the game:
+As a summary of what will come (as well as quick links to the main sections on this page), this are the ways to play the game:
 
 * [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
-* Local PC installation
-  * For the base game and thadunge2 modded version
-  * For Clover Edition
-* Official website
-* Android and IOS ports
+* [Local PC installation]()
+  * Base game and thadunge2 modded version
+  * Clover Edition
+* Official versions (from the original author)
+  * Website
+  * Android and IOS ports
 
 ================================================================
 
@@ -165,3 +166,98 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 ================================================================
 
+## Local Installs
+>#### So Colab was an online way to play the game, really useful if you have a potato PC, but what if I have a powerful gaming rig? Can I install the game on my computer without depending on Google hardware? Any benefits from doing so?
+>Yes you can, as long as you met the appropiate requisites there shouldn't be much differences between playing on Colab or locally.
+>
+>The benefits:
+>* Not depending on Google hardware, which means you won't ever encounter the disconnection bug (good news if this happened to you too often).
+>* Not needing a Google Drive account, which is necessary for playing on Colab.
+>* Not needing internet connection at all to play the game.
+>* **(Official versions only)** Not having your sessions and stories being saved in a server, being it a publicly viewable one in Google Cloud, or in the original author personal servers.
+>* **(Colab only)** Not having your stories being saved inside Google Drive, which theorically Google could have access to, however that would be a tremendous breach of privacy, so you don't really have to worry about this unless you start writing about secret terrorist plots in Arabic. 
+
+***
+
+>#### Ok, give it to me straight. What are the required specs?
+>First off, take note that different versions of the game **do have** different requisites. And those requisites are just the bare minimum to get the game running, lower specs may run it slower or don't get it running at all, while higher specs will run the game more smothly and faster.
+>
+>Requisites:
+>* Base game and thadunge2 modded version:
+>   * 64-bit Windows, either 16+ GB of RAM to run this on your CPU, or have a CUDA (NVidia cards only) enabled GPU with 12+ GB of VRAM
+>* Clover Edition:
+>   * 64-bit Windows, either 8+ GB of RAM to run this on your CPU, or have a CUDA (NVidia cards only) enabled GPU with 6+ GB of VRAM
+>
+>As you can see, the base game and thadunge2 modded version require hardware that very few people have, while Clover Edition requires half of that requisites and is thus more affordable to many.
+
+***
+
+>#### Nice, but what are the differences between the 3?
+>**Base game**: is basically that, the original untouched game files, it doesn't have barely any extra commands or functionalities. Is good in and of itself, but is very barebones nonetheless.
+>
+>To quote what Anons usually say about it:<br>
+>* **"If you've already tried thadunge2 or Clover Edition, going back to the mormon version is like drinking bland, boring, generic, store brand knockoff cola after tasting Classic Coke."**<br>
+>* **"Once you get a taste of thadunge2 or Clover Edition you'll never accept an inferior product."**
+>
+>**Thadunge2 modded version**: a mod of the base game, adds plenty of commands and functionalities, thus making it a better product. Problem with it is that it requires the same requirements as the base game, thus is not very affordable for playing it locally, so most only use it on Colab.
+>
+>**Clover Edition**: is another modded version, but instead of only being a mod this one is more of a complete rewrite of the base game, adding many (but currently not all) of thadunge2 commands and functionalities, extra features, and neat visuals. And its main selling point? Halving the requirements needed, thus making it very affordable to play locally if you have a mid-tier gaming PC.
+
+***
+
+>#### So Clover Edition needs less to do the same, where is the catch?
+>There is no catch, to understand where the difference comes from you first need to understand where the main source of the requirements is: that is the AI's brain (AKA the model it uses).
+>
+>**Tensorflow**: the base game, and thus also thadunge2, use models that need this installed, as the models need that to run as they were created using it. The main catch of this models created through this is that they are pretty big (5GB per 1558M model), and they require pretty good hardware to run (AKA the requirements from the base game). These models are also encoded using a 32-bits float precission, which all in all is unncessary as they bring very little gain for too much processing power.
+>
+>**PyTorch**: this is what Clover Edition uses, models using and created through this are much more efficient in regards to processing power, with very little loss compared to tensorflow. Since creating the models through PyTorch is little difficult, what is usually done is creating the models using tensorflow, and then convert them to PyTorch. These models are encoded using 16-bits float precission, which means that the models require **half** of the usual requirements to run, while having very little loss in terms of model quality.
+>
+>This is mainly where the differences come from. Other factors are that Clover Edition uses some word filtering while the models process your inputs that allows the AI to be less repetitive, and prevents the loopings it sometimes falls into.
+
+***
+
+>#### So thadunge2 or Clover Edition?
+>thadunge2 accepts every pull request people send him, so it has more features but it breaks from time to time.
+>
+>Clover has colors, more prompts (scrapped from the [Custom Prompts](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Custom-Prompts-Index) Wiki pages) and can be run offline with only 8GB of VRAM (half of the one needed to run the base game).
+>
+>Summary:
+>
+>* thadunge2 if on Colab or you want better commands.
+>
+>* CloverAnon if you run locally, want more compressed models and 1337 visuals.
+
+***
+
+>#### Ok, so how I go about installing them?
+>Each version requires a different installation method, as they may use different kind of models (like Clover Edition does).<br>
+>There are 2 ways in which it can be done, either installing the dependecies manually or doing so with authomatic installers, both ways work and are the same.
+>
+|Base game + thadunge2 | Clover Edition |
+| :---: | :---: |
+| <img width="64" src="https://user-images.githubusercontent.com/58800629/72670565-746d3c80-3a1d-11ea-986f-df290657d2e2.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72672110-33345700-3a34-11ea-99ab-9234891f6e5f.png"> |
+| [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)) | [GitHub page](https://github.com/cloveranon/Clover-Edition#installation-instructions) |
+| How to install the base game, and how to apply any modded versions to it. Either manually or with authomatic installers. | How to install Clover Edition. Either manually or with authomatic installers. |
+>
+>**Do note** that you **cannot** use tensorflow models with Clover Edition or (inversely) PyTorch models with the base game, as the engines aren't build around them respectively. If you try to do so, it will inmediatly throw you an error and it won't work. 
+>
+>You **have** to use the corresponding models depending on the game version you use. Which means that to use models that use tensorflow in Clover Edition you have to either:
+>* Grab the model already converted to PyTorch by some Anon, like the ones [here](https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA).
+>* Convert the tensorflow model to PyTorch by using the tool designed for that [here](https://github.com/cloveranon/Clover-Edition#converting-tensorflow-model-to-pytorch).
+
+***
+
+>#### Nice, thank you very much. Anything else I should need to know?
+>Yes, just one thing.
+>
+>If you want to use different models to the default vanilla one (be it either in its tensorflow or PyTorch form), you have to place them in one of the game's folders.
+>
+>You need to go to your game's folder then \generator\gpt2\models\ and place your new model's folder there, then you can select it when starting the game.
+>
+>In Colab the process is similar but instead of the game's folder being in your PC, it is instead inside your Google Drive account. Just search the model's folder like above and do the same, i.e. placing your desired model's folder there.
+>
+>Also take into account that depending on the complexity/quality of the model in question it will take higher/lower specs to run it (a 774M model requires half of the processing power of a 1558M one, etc.), the other playing factor being whether it is build around tensorflow or PyTorch.
+>
+>With that, the sections covering Anon's modded versions are concluded. Let's go to the final one, i.e. the one dealing with the official versions.
+
+================================================================
