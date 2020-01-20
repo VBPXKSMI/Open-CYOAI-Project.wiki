@@ -2,8 +2,7 @@
 
 ### [Home](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki)
 
-**Essentials**
-* [(FAQ) Frequently Asked Questions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/(FAQ)-Frequently-Asked-Questions)
+**Main section**
 * [Online versions (works on mobile, use this if you have shitty PCs)](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Online-versions-(works-on-mobile,-use-this-if-you-have-shitty-PCs))
    * [Up to date Colab](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb)
    * [Old Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb)
@@ -15,16 +14,21 @@
 * [Models and Datasets](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Models-and-Datasets)
    * [Trained models made by Anons](https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw)
    * [Vanilla GPT-2 models + 2 CYOA data](https://mega.nz/#F!U8QA0KCC!CY3GCnavOfNz18clY1lBgA)
+
+**Essential Info**
+* [(FAQ) Frequently Asked Questions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/(FAQ)-Frequently-Asked-Questions)
 * [General Advice and Info](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/General-Advice-and-Info)
 * [Colab Troubleshooting](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Colab-Troubleshooting)
-* [How to save your AI from becoming retarded](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded)
-
-**Extra features**
-* [How to make the Colab version look nice on mobile](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-Colab-version-look-nice-on-mobile)
-* [Customize the game render in Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Customize-the-game-render-in-Colab)
-* [Easy guide on how to fully screencap your stories](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Easy-guide-on-how-to-fully-screencap-your-stories)
-* [How to make the AI display images related to the text](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-AI-display-images-related-to-the-text)
-* [Drawfag OC](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Drawfag-OC)
-* [View publicly saved stories in the Google Cloud](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/View-publicly-saved-stories-in-the-Google-Cloud)
 * [About Complaints and Shitposting](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/About-Complaints-and--Shitposting)
+
+**Tips and tricks**
+* [How to save your AI from becoming retarded](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-save-your-AI-from-becoming-retarded)
+* [Customize the game render in Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Customize-the-game-render-in-Colab)
+* [How to make the Colab look nice on mobile](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-Colab-version-look-nice-on-mobile)
+* [How to make the AI display images related to the text](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-make-the-AI-display-images-related-to-the-text)
+
+**Extra**
+* [Easy guide on how to fully screencap your stories](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Easy-guide-on-how-to-fully-screencap-your-stories)
+* [View publicly saved stories in the Google Cloud](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/View-publicly-saved-stories-in-the-Google-Cloud)
+* [Drawfag OC](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Drawfag-OC)
 * [Feedback Template](https://pastebin.com/raw/iSxqSW9Q)
