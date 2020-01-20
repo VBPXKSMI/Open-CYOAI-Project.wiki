@@ -6,9 +6,11 @@
 # How to use new models
 Steps to use different models (be them either tensorflow or PyTorch ones) other than the default vanilla one:
 
+**WARNING**: always make backup copies before replacing files.
+
 **Colab** 
 1) Download your desired model.
-2) Upload said model to your Google Drive account.
+2) Upload said model to your Google Drive account (this may take a good ammount of time depending on your upload speed).
 2) Place your new model's folder inside \"game folder"\generator\gpt2\models\
 3) Select the model you want to use when starting the game.
 
