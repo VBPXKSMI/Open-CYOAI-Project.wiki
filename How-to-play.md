@@ -2,22 +2,22 @@
 
 ================================================================
 
-This page will tell you where and how to starting playing. It **will not** explain how to play in game nor cover any other unrelated topic.
+This page will tell you where and how to start playing. It **will not** explain how to play in game nor cover any other unrelated topic.
 
 ================================================================
 
 After reading that hefty introduction in the previous sections, you may be wondering where the hell the play button is located. Well, luckily for you, this page will spell out that, and clear a few things about the different versions of the game along the way.
 
-As a summary of what will come (as well as quick links to the main sections on this page), this are the ways to play the game:
+Short summary (**click on the links if you just want go ahead and play**):
 
 * [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
-* [Local PC installation](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#ok-so-how-i-go-about-installing-them)
+* [Offline PC installations]()
   * Base game and thadunge2 modded version
   * Clover Edition
-* Official versions (from the original author)
+* [Official versions]() (from the original author)
   * Website
   * Android and IOS ports
 
@@ -76,7 +76,9 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72467910-ba769600-37ba-11ea-8dfb-af80142d6fc3.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72467894-b0549780-37ba-11ea-9846-a6784470ed8f.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72468024-fe699b00-37ba-11ea-9bd1-e2fc34e0d914.png"> |
 | [Latest](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Open_CYOAI.ipynb) | [Beta](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/beta/Open_CYOAI_BETA.ipynb) | [Colab v1.0](https://colab.research.google.com/github/VBPXKSMI/Open-CYOAI-Project/blob/master/Old_Open_CYOAI.ipynb) |
 | This is the Colab in the master branch, meaning is the one that is intended to be played by most, as it has gone out of Beta development, thus being polished and as bug free as possible. Is fairly easy to use as it is pretty straightfoward to get it running. Some Anons report having disconnects sometimes while using it, but otherwise it is pretty stable. | This is the Colab in the Beta branch, meaning bugs are to be expected as what is done here is mostly experimental and awaiting for feedback and tests before going into the master branch (which could take a while). This also means that, if you used it, you would have access to the new features before everyone else, while also providing the much needed feedback and helping the project in the process. So feel free to use it at your leisure and don't forget to give your feedback in the threads. | This is an old version of the Colab that is supposed to be used only when you encounter the disconnect bug too usually, as apparently it is more "stable" as reported by some Anons, but this might just be confirmation bias / placebo effect, so judge by yourself. Do note that it requires a few more steps to get it running (nothing too difficult really) but the main problem with it is that it's not getting updated actively anymore, so bugs may be encountered and new features may not be included on it. Otherwise it can be used with no problems. |
-
+>
+>If you want to use different models other than the default one, go to the [Models and Datasets](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Models-and-Datasets) page.
+>
 >With this, you can proceed to play the game by just going there and reading the fairly short guides inside.
 >
 >Now, for the next section...
@@ -239,24 +241,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 | [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)) | [GitHub page](https://github.com/cloveranon/Clover-Edition#installation-instructions) |
 | How to install the base game, and how to apply any modded versions to it. Either manually or with authomatic installers. | How to install Clover Edition. Either manually or with authomatic installers. |
 >
->**Do note** that you **cannot** use tensorflow models with Clover Edition or (inversely) PyTorch models with the base game, as the engines aren't build around them respectively. If you try to do so, it will inmediatly throw you an error and it won't work. 
->
->You **have** to use the corresponding models depending on the game version you use. Which means that to use models that use tensorflow in Clover Edition you have to either:
->* Grab the model already converted to PyTorch by some Anon, like the ones [here](https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA).
->* Convert the tensorflow model to PyTorch by using the tool designed for that [here](https://github.com/cloveranon/Clover-Edition#converting-tensorflow-model-to-pytorch).
-
-***
-
->#### Nice, thank you very much. Anything else I should need to know?
->Yes, just one thing.
->
->If you want to use different models to the default vanilla one (be it either in its tensorflow or PyTorch form), you have to place them in one of the game's folders.
->
->You need to go to your game's folder then \generator\gpt2\models\ and place your new model's folder there, then you can select it when starting the game.
->
->In Colab the process is similar but instead of the game's folder being in your PC, it is instead inside your Google Drive account. Just search the model's folder like above and do the same, i.e. placing your desired model's folder there.
->
->Also take into account that depending on the complexity/quality of the model in question it will take higher/lower specs to run it (a 774M model requires half of the processing power of a 1558M one, etc.), the other playing factor being whether it is build around tensorflow or PyTorch.
+>If you want to use different models other than the default one, go to the [Models and Datasets](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Models-and-Datasets) page.
 >
 >With that, the sections covering Anon's modded versions are concluded. Let's go to the final one, i.e. the one dealing with the official versions.
 
