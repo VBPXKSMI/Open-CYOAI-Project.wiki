@@ -1,7 +1,7 @@
 | Warning |
 | :---: |
 | You **cannot** use tensorflow models with Clover Edition or (inversely) PyTorch models with the base game and thadunge2, as the engines aren't build around them respectively. If you try to do so, it will inmediatly throw you an error and it won't work. |
-| You **have** to use the corresponding models depending on the game version you use. So to use models that use tensorflow in Clover Edition you have to either:<br> **Grab the model** already converted to PyTorch by other Anons, like the ones [here](https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA).<br> **Convert the tensorflow model to PyTorch** by using the tool designed for that [here](https://github.com/cloveranon/Clover-Edition#converting-tensorflow-model-to-pytorch). |
+| You **have** to use the corresponding models depending on the game version you use.<br> So to use models that use tensorflow in Clover Edition you have to either:<br> **Grab the model** already converted to PyTorch by other Anons, like the ones [here](https://mega.nz/#F!4e5kRCIB!v7q0ItVjhhGcIqfZOZy9yA).<br> **Convert the tensorflow model to PyTorch** by using the tool designed for that [here](https://github.com/cloveranon/Clover-Edition#converting-tensorflow-model-to-pytorch). |
 
 # How to use new models
 Steps to use different models (be them either tensorflow or PyTorch ones) other than the default vanilla one:
