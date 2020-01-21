@@ -328,4 +328,4 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >
 >With this the page is finished, now you know where and how to play the game.
 >
->Next section will detail how to play in-game, i.e. what are and how the commands function.
+>Next page will detail how to play in game, i.e. what are and how the commands function.
