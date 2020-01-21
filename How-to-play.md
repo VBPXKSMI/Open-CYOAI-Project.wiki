@@ -8,7 +8,7 @@ This page will tell you where and how to start playing. It **will not** explain 
 
 After reading that hefty introduction in the previous sections, you may be wondering where the hell the play button is located. Well, luckily for you, this page will spell out that, and clear a few things about the different versions of the game along the way.
 
-Short summary (**click on the links if you just want go ahead and play**):
+Short summary (**click on the links if you just want to go ahead and play**):
 
 * [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
   * Latest up-to-date version
@@ -246,3 +246,86 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >With that, the sections covering Anon's modded versions are concluded. Let's go to the final one, i.e. the one dealing with the official versions.
 
 ================================================================
+
+##Official versions
+>#### Official version? I thought all the above was official...
+>Then you were wrong, what was discussed so far pertained only to 4chan Anons modded versions.
+>
+>The official ones differ greatly, although not in a possitive way.
+
+***
+
+>#### Ok, and what are those differences?
+>Aside from what was discussed above (particularly [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#so-colab-was-an-online-way-to-play-the-game-really-useful-if-you-have-a-potato-pc-but-what-if-i-have-a-powerful-gaming-rig-can-i-install-the-game-on-my-computer-without-depending-on-google-hardware-any-benefits-from-doing-so)) there are other differences.
+>
+>The negative ones:
+>* All official versions upload your stories to either a public bucket in Google Cloud (no joke), or go directly to the mormon servers. While **all Anons versions** have upload to the cloud off by default, nor recollect any kind of info.
+>* All official versions require you to provide an email to play (Colab too requires an email, in the form of a Google Drive account, but you are probably safer with Google than providing an email to a third party).
+>* All official versions are free to use, but have a separate patreon wall, and nobody knows if or when it will be mandatory to play. While **all Anons versions** are free to use and Open Source, and will continue to be so.
+>* All official versions are severily behind Anons versions, both contents, code and visual wise.
+>* All official versions are prone to be censored, the author **confirmed** he has plans to tackle "problematic words and content". While **all Anons versions** have "/censor" off by default, while there is no kind of restriction to the kind of content the models handle.
+>
+>The possitive ones:
+>* As the author has more resources (thanks to his patreon bucks), he is able to maintain his own private server (rented to a third party). This means he doesn't have to rely on Colab and its Google hardware (no disconnect bug), nor in the user's hardware as he can provide the hardware himself. Even then, sometimes even his servers get overloaded so it isn't exactly fail proof.
+>* Availability, as you can play them with very few effort through the website or the mobile ports.
+>
+>This all means that the official versions offer easiness of use for the players, although at the cost of game quality and very serious attempts to reduce freedom of the players(which includes both content, and free availability).
+>
+>Nevertheless, we offer you the choice to play them if you wish so for whatever reason.
+
+***
+
+>#### Seems that it has some flaws. By the way, I keep seeing references to a mormon or something, what's up with that?
+>Good catch, if you have been reading from the beggining of the table of contents, this is the first time a reference to ((HIM)) is made.
+>
+>And all those references correspond to the original author's (Nick Walton) different nicknames.
+
+***
+
+>#### What? Explain more in detail.
+>The author earned himself several nicknames since the very first day the game was launched, mostly through how awful and idiotic his actions were. Thus, Anons made some nice nicknames to refer to him and his official versions, and have been calling out his bullshit since day 1.
+
+***
+
+>#### Sounds a little biased don't you think? Why do you hate him so much?
+>Nobody hates him personally, just how he has managed everything since the beggining.
+>
+>A logical/unbiased/chronological explanation of the events (as seen by Anons) goes as follows:
+>
+>* As soon as the game got sort of popular (meaning since Day 1) he immediately launched a Patreon and rebuilt his website to beg for money under false pretenses ("it costs $62,000 a month for our servers to run this game!") and made promises he literally can't deliver on. It's obvious he's gone into full grifter mode to scam normalfags and retards into paying him an AI researcher's salary as a college undergrad.<br>
+>It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.<br>
+>Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
+>
+>Even after all that, his versions are still provided here even if there is no obligation to do so, and everyone reconigze his due credit for being the first to show the unexplored potential this kind of technology has for the videogame industry.
+
+***
+
+>#### Seems that greed got the better part of him. Anything else I should need to know about him?
+>You may see him been refered by different nicknames, both in the Wiki pages as well as in the threads.
+>
+>Most common nicknames are:
+>* The mormon (most common one, is due to him being a mormon, as well as attending a mormon university in Utah)
+>* ((HIM)) (common one, short version of the above)
+>* mormon-jew (self explanatory)
+>* The grifter
+>* Conman
+>* Scammer
+>* Todd v2.0
+>* Yanderdev v2.0
+>
+>But enough talking about him, nobody cares what he does since a long time ago.
+
+***
+
+>#### No more talking about him, got it. So, where are the official versions?
+>Here they are, **do note** that they all are fundamentally the same across platforms, and they all use the same default model as the Anons versions.
+
+| Official Website | Android + IOS ports |
+| :---: | :---: |
+| <img width="64" src="https://user-images.githubusercontent.com/58800629/72772839-e42d2400-3be3-11ea-805e-3cc1bd0cf435.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72771881-0f624400-3be1-11ea-9765-50926ec1200b.png"> <img width="64" src="https://user-images.githubusercontent.com/58800629/72771887-138e6180-3be1-11ea-9c38-3dcaaf45dc3f.png"> |
+| [Website](https://play.aidungeon.io/) | [Wiki page](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/(((HIS)))-ANDROID-APK-plus-IOS-versions) |
+| Direct and simple, just click and play. | The android and IOS ports of the game to play on mobile. |
+>
+>With this the page is finished, now you know where and how to play the game.
+>
+>Next section will detail how to play in-game, i.e. what are and how the commands function.
