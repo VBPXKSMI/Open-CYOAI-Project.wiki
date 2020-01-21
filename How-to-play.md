@@ -10,14 +10,14 @@ After reading that hefty introduction in the previous sections, you may be wonde
 
 Short summary (**click on the links if you just want to go ahead and play**):
 
-* [Colab](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#very-well-but-enough-of-info-i-want-links-and-i-want-them-now)
+* <a href="#1">Colab</a>
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
-* [Offline PC installations](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#ok-so-how-i-go-about-installing-them)
+* <a href="#2">Offline PC installations</a>
   * Base game and thadunge2 modded version
   * Clover Edition
-* [Official versions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#no-more-talking-about-him-got-it-so-where-are-the-official-versions) (from the original author)
+* <a href="#3">Official versions</a>
   * Website
   * Android and IOS ports
 
@@ -70,6 +70,8 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >#### Very well, but enough of info, I want links and I want them now.
 >Patience is a virtue that you don't seem to have but here they will be covered.<br> 
 >Take note that they are all hosted in this repository (if you didn't noticed it before, this repository contains more than just the Wiki):
+
+<a id="1" />
 
 | Up to date Colab | Beta Colab | Old Colab |
 | :---: | :---: | :---: |
@@ -235,7 +237,9 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >#### Ok, so how I go about installing them?
 >Each version requires a different installation method, as they may use different kind of models (like Clover Edition does).<br>
 >There are 2 ways in which it can be done, either installing the dependecies manually or doing so with authomatic installers, both ways work and are the same.
->
+
+<a id="2" />
+
 |Base game + thadunge2 | Clover Edition |
 | :---: | :---: |
 | <img width="64" src="https://user-images.githubusercontent.com/58800629/72670565-746d3c80-3a1d-11ea-986f-df290657d2e2.png"> | <img width="64" src="https://user-images.githubusercontent.com/58800629/72672110-33345700-3a34-11ea-99ab-9234891f6e5f.png"> |
@@ -320,6 +324,8 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 >#### No more talking about him, got it. So, where are the official versions?
 >Here they are, **do note** that they all are fundamentally the same across platforms, and they all use the same default model as the Anons versions.
+
+<a id="3" />
 
 | Official Website | Android + IOS ports |
 | :---: | :---: |
