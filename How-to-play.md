@@ -17,7 +17,7 @@ Short summary (**click on the links if you just want to go ahead and play**):
 * [Offline PC installations](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#ok-so-how-i-go-about-installing-them)
   * Base game and thadunge2 modded version
   * Clover Edition
-* [Official versions]() (from the original author)
+* [Official versions](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-to-play#no-more-talking-about-him-got-it-so-where-are-the-official-versions) (from the original author)
   * Website
   * Android and IOS ports
 
