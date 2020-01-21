@@ -288,7 +288,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 ***
 
->#### Sounds a little biased don't you think? Why do you hate him so much?
+>#### Sounds a little biased, don't you think? Why do you hate him so much?
 >Nobody hates him personally, just how he has managed everything since the beggining.
 >
 >A logical/unbiased/chronological explanation of the events (as seen by Anons) goes as follows:
