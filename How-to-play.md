@@ -247,7 +247,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 
 ================================================================
 
-##Official versions
+## Official versions
 >#### Official version? I thought all the above was official...
 >Then you were wrong, what was discussed so far pertained only to 4chan Anons modded versions.
 >
