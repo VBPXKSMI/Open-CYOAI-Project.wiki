@@ -296,7 +296,7 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 >It was a neat original idea, but he didn't do anything exceptional with it. He trained an already-made AI model on some data he downloaded from a website ("https://chooseyourstory.com", that is now pissed at him for doing so) using a FOS library called "gpt-2-simple", and then built a basic Python wrapper for formatting the input and trimming the output, and put that into a Jupyter notebook (something everyone learns how to do in their first machine learning class) on the Colab servers (using Google's processing power at no cost to him). Literally any undergrad CS student could have done what he did. We all taught ourselves how to do it once we got pissed off at how shitty his model was and we've been modding his game since Day 1.<br>
 >Literally the only costs he incurred were hosting the 6GB model on his own servers like a retard, and aside from having a neat idea he's done nothing to deserve $140,000/year. His code was buggy as shit and crashed constantly until other people patched it up for him. He has no humility and went out of his way to grift people as soon as he got his fifteen seconds of fame.
 >
->Even after all that, his versions are still provided here even if there is no obligation to do so, and everyone reconigze his due credit for being the first to show the unexplored potential this kind of technology has for the videogame industry.
+>Even after all that, his versions are still provided here, even if there is no obligation to do so, and everyone reconigzes his due credit for being the first one to show the unexplored potential this kind of technology has for the videogame industry.
 
 ***
 
