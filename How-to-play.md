@@ -10,14 +10,14 @@ After reading that hefty introduction in the previous sections, you may be wonde
 
 Short summary (**click on the links if you just want to go ahead and play**):
 
-* <a href="#1">Colab</a>
+* [Colab](#1)
   * Latest up-to-date version
   * Beta version
   * Old "stable" version
-* <a href="#2">Offline PC installations</a>
+* [Offline PC installations](#2)
   * Base game and thadunge2 modded version
   * Clover Edition
-* <a href="#3">Official versions</a>
+* [Official versions](#3)
   * Website
   * Android and IOS ports
 
