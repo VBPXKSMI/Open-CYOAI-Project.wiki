@@ -248,10 +248,10 @@ It's recommended to **read the entire page**, to have a clear understanding of t
 ================================================================
 
 ## Official versions
->#### Official version? I thought all the above was official...
+>#### Official version? I thought all of the above was official...
 >Then you were wrong, what was discussed so far pertained only to 4chan Anons modded versions.
 >
->The official ones differ greatly, although not in a possitive way.
+>The official ones differ greatly, although not exactly in a possitive way.
 
 ***
 
