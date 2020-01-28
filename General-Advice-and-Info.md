@@ -190,7 +190,7 @@
 >
 >(X) /context lets you alter information in the AI context memory for that session.
 >
->All of these work on thadunge2 and around 50% of them are in Clover Edition.
+>All of these work on both thadunge2 and in Clover Edition (although there are other commands that differ between versions).
 
 ***
 
