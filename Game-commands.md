@@ -35,23 +35,26 @@ Example: !The dragon swoops down and eats one of the orcs before flying away.
 
 Example 2: !You look at the back of Ganondorf's hand and see a golden triangle on it. You gasp as you realize he holds the triforce of power.
 
-#### /revert 
-This takes back the last action you just did and goes back 1 turn in the story.
-  
-#### /retry 
-This is the equivalent of you typing /revert and then typing the same thing you just did and hitting enter. The AI will just do it for you so you do the same thing you just did but want a different outcome.
+#### /context 
+This let's you edit whatever you put in /remember before. Example: Earlier you put /remember I am a potato. After you type /context it will say You know I am a potato. and you can edit it just like how you would edit with /revert and the AI will remember whatever it is you changed it to.
 
-#### /quit 
-Quits the game and saves.
+#### /help 
+Shows the instructions again in case you forgot them or don't want to scroll up.
 
 #### /restart 
 Starts the same game over but your prompt and temp/top_p/top_k settings are still the same. If you're using Thadunge it will also remember whatever you told the AI to remember when using /remember.
 
+#### /retry 
+This is the equivalent of you typing /revert and then typing the same thing you just did and hitting enter. The AI will just do it for you so you do the same thing you just did but want a different outcome.
+
+#### /revert 
+This takes back the last action you just did and goes back 1 turn in the story.
+
+#### /quit 
+Quits the game and saves.
+
 #### /print 
 Shows the story so far without including any commands you input during it. Great for taking screenshots.
-
-#### /help 
-Shows the instructions again in case you forgot them or don't want to scroll up.
 
 #### Thadunge:/temp #.# Clover:set temp #.#
 Changes the AI's temperature. The simple way of putting it is how random the AI is. 0.2 is less random and more coherent. 0.4 is normal which is usually pretty random. 0.6 and up is just pure random nonsense which can be fun but don't expect a real coherent story to occur. The default is 0.4.
@@ -59,24 +62,27 @@ Changes the AI's temperature. The simple way of putting it is how random the AI 
 #### Thadunge:/top #.# Clover:set top_p 
 Changes the AI's top_p. Default is 0.9. Might as well also be how random the AI is. I'd leave this alone unless you know what you're doing. If you lower it the story will be less random but the AI might have some problems. If you raise it all hell will probably break loose and it will just be worthless random occurrences the whole way through your story.
 
-***
-
-## Thadunge Only Commands:
-
 #### /alter 
 This let's you change the last thing the AI said. Example: You enter the forest and see a giant tree. You begin to climb the tree and stand on one of it's branches to check on your surroundings. Okay so I just said enter the forest I did NOT say climb a tree so let's /revert and choose 1)Remove a sentence. and just remove the bits about climbing the tree. The tree can stay for all I care I just want my actions to be my own. You can also edit the starting prompt of your story with this command.
-
-#### /reset 
-Ends the current game completely while saving it and starting fresh so you can enter a new prompt/choose a new starting prompt.
-
-#### /cloud off/on 
-Turns off and on cloud saving when you use the "save" command.
 
 #### /save 
 Makes a new save of your game and gives you the save ID.
 
 #### /load 
 Asks for a save ID and loads the game if the ID is valid.
+
+#### /remember XXX 
+Make the AI remember something for the rest of the story so it doesn't forget in 12 turns. Example: /remember My name is Johnny. Another example: /remember Lilly is my cat girl slave.
+
+***
+
+## Thadunge Only Commands:
+
+#### /reset 
+Ends the current game completely while saving it and starting fresh so you can enter a new prompt/choose a new starting prompt.
+
+#### /cloud off/on 
+Turns off and on cloud saving when you use the "save" command.
 
 #### /encrypt 
 Turns on encryption when saving and loading.
@@ -92,12 +98,6 @@ This will let you tell the AI to respond within a certain amount of seconds. I u
 
 #### /raw off/on 
 Don't bother touching this command just leave it set to off.
-
-#### /remember XXX 
-Make the AI remember something for the rest of the story so it doesn't forget in 12 turns. Example: /remember My name is Johnny. Another example: /remember Lilly is my cat girl slave.
-
-#### /context 
-This let's you edit whatever you put in /remember before. Example: Earlier you put /remember I am a potato. After you type /context it will say You know I am a potato. and you can edit it just like how you would edit with /revert and the AI will remember whatever it is you changed it to.
 
 ***
 
