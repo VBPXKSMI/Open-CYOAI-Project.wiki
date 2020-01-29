@@ -130,5 +130,8 @@ There is no definitive answer for this yet but in my experience 0.2 temp and 0.9
 #### W.How do you turn off the d20 command in Clover?
 /set action-d20 off
 
-#### X.This FAQ is missing a question I have and I swear it's important enough to be added! What do I do!?
+#### X. Is it better to write a lot of text in the prompt or the context?
+Dump your wall of text into the prompt. The AI is going to use that to make the setting in the first place so you want more details there. If you want the AI to specifically remember something though add it to the context as well. Be warned though that the more context you have the longer the response time for the AI as it has to run through the context every time before it responds.
+
+#### Y.This FAQ is missing a question I have and I swear it's important enough to be added! What do I do!?
 If you have a question and answer you seriously want added to this page then submit an issue to the github and I'll add it as soon as I possibly can.
