@@ -1,4 +1,4 @@
-# ORIGINAL CODE
+## ORIGINAL / OLD CODE
 
     def play_aidungeon_2():
     
@@ -11,7 +11,7 @@
         print("\nInitializing AI Dungeon! (This might take a few minutes)\n")
         generator = GPT2Generator()
 
-# NEW CODE
+## NEW CODE
 
     def play_aidungeon_2():
     
