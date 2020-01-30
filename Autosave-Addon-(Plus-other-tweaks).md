@@ -1,4 +1,8 @@
-A guide on how to: Modify the game to write the save files to your computer and add an autosave feature (Plus other tweaks). [Offline users only]
+A guide on how to modify the game to write the save files to your computer and add an autosave feature (Plus other tweaks). **[Offline users only]**
+
+[Autosave](#1)
+
+[Extra features](#2)
 
 Prerequisite: 
 
@@ -26,11 +30,11 @@ The section starting with
         story_manager.story.rating = rating_float
         break
 
-this is the section that handles the actual input command logics.
+This is the section that handles the actual input command logics.
 
-================================================================
+<a id="1" />================================================================
 
-### To add autosaving to local directory:
+#### Add autosaving to a local directory
 
 1. In your AIDungeon directory, create a new directory named "saves"
 
@@ -175,9 +179,9 @@ add in
             if autosave:
                 story_manager.story.save_to_storage(overwrite=True)
 
-================================================================
+<a id="2" />================================================================
 
-Change 'temperature' and 'top_k' while in progress
+#### Change 'temperature' and 'top_k' while in progress
 !! Warning: Requires a lot of RAM, make sure you have ~6GB of free memory !!
 
 1. In [help texts], add
@@ -197,7 +201,7 @@ Change 'temperature' and 'top_k' while in progress
 
 ================================================================
 
-Change 'memory' while in progress, this is how much of the current story you want to feed to the generator
+#### Change 'memory' while in progress, this is how much of the current story you want to feed to the generator
 
 1. In [help texts], add
 
@@ -213,7 +217,7 @@ Changes the memory value. Default is 20, try lowering it if your game crashes af
     
 ================================================================
 
-Print out the current settings
+#### Print out the current settings
 
 1. In [help texts]
 
@@ -228,7 +232,3 @@ Print out the current settings
                     text += "\ntemperature is set to: " + str(temp)
                     text += "\ntop_k is set to:       " + str(top_k)
                     print(text)
-
-
-
-(English is not my primary language and this is my first time writing a guide, so if you feel that any part of this document is confusing or poorly worded, feel free to rewrite it and redistribute your own version).
