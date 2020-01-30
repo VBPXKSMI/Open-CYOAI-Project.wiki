@@ -5,23 +5,22 @@
 ================================================================
 
 >nickwalton/AIDungeon (original/vanilla, changed to AIDungeon/AIDungeon around 9/12/19 and added a censor toggle around 11/12/19)
-
+>
 >PolarManne/AIDungeon (uncensored, Tarumath was the same repo but a different collab) [7/12/19]
-
+>
 >WAUthethird/AIDungeon-Uncensored (second uncensored version) [10/12/19]
-
+>
 >original Drive method stops working
-
+>
 >Akababa/AIDungeon (censored) [10/12/19]
-
+>
 >Telain/AIDungeon and asazary/AIDungeon (uncensored) [10/12/19]
-
+>
 >aidungeon99999/AIDungeon-Uncensored (fork of WAUthethird, created because people were wary of the previous forks, then received temperature tweaks and eventually let you pick temp and top_k before starting) [11/12/19]
-
+>
 >Sojournophile/AIDungeon-Uncensored (fork of aidungeon99999, to circumvent anon99999's drama whoring) [11/12/19]
-
+>
 >Tarumath/Thadunge2-Fork-Working-Colab (repo with Colab that let you play directly with thadunge2 fork) [12/12/19]
-
 
 ================================================================
 
