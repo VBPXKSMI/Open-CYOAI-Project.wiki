@@ -1,8 +1,7 @@
-**DISCLAIMER**
-
-    This guide assumes you are going to use Google Chrome. 
-    The steps should be similar if you use another browser but this is untested and results are not guaranteed. 
-    This works with both the Colab (online) and Local (offline) versions.
+>#### DISCLAIMER
+>This guide assumes you are going to use Google Chrome.<br>
+>The steps should be similar if you use another browser but this is untested and results are not guaranteed.<br>
+>This works with both the Colab (online) and Local (offline) versions.
 
 ================================================================
 
