@@ -87,7 +87,7 @@ https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki
 Not now and hopefully never. Please don't make one. We really don't need one. I promise you the threads are enough for us. We do not need one under any circumstances.
  
 #### O.Which model is the best for smut?
-Absolutely not the pure smut trained one. No I am not joking or being sarcastic ignore that one it spews out pure nonsense. So far it seems the consensus is that the one trained on novels is the best. 
+Absolutely not the pure smut trained one. No I am not joking or being sarcastic ignore that one it spews out pure nonsense. The best model for smut is actually the base model. Every other model is smaller in size and thus doesn't have as much information to work with to give a clean coherent smut story.
 
 Download link here: https://mega.nz/#F!51ED1CSA!YbifAmboqSLCrr3Y78axqw!gttGFYqS
 
