@@ -20,12 +20,10 @@ Oh and it's set to use local storage for saving/loading rather than the Google b
 
 DOUBTS:
 
->So if I copied all my custom promp in the context part while ALSO putting it in the starting prompt, will the AI remember better the custom prompt because of the context?
-
-The context is the part you want it to remember forever, the starting prompt is just how you're starting your story off, and will eventually be forgotten (a few actions down the line).
-
-So if you typed it on the context and starting prompt, it will be probably doubled info until it forgets the starting prompt. Not sure if it will make the doubled info more relevant, but shouldn't matter because it's only temporary anyways.
-You should be able to put the entire thing there in context, but be really careful because it will remember everything there forever. So stuff like needing to kill a dragon will still be your mission even after killing said dragon.
+>#### So if I copied all my custom promp in the context part while ALSO putting it in the starting prompt, will the AI remember better the custom prompt because of the context?
+>The context is the part you want it to remember forever, the starting prompt is just how you're starting your story off, and will eventually be forgotten (a few actions down the line).
+>
+>So if you typed it on the context and starting prompt, it will be probably doubled info until it forgets the starting prompt. Not sure if it will make the doubled info more relevant, but shouldn't matter because it's only temporary anyways. You should be able to put the entire thing there in context, but be really careful because it will remember everything there forever. So stuff like needing to kill a dragon will still be your mission even after killing said dragon.
 
 ================================================================
 
