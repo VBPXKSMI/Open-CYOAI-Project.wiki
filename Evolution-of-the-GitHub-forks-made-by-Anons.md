@@ -4,23 +4,23 @@
 
 ================================================================
 
->nickwalton/AIDungeon (original/vanilla, changed to AIDungeon/AIDungeon around 9/12/19 and added a censor toggle around 11/12/19)
+>[nickwalton/AIDungeon](https://github.com/nickwalton/AIDungeon) (original/vanilla, changed to AIDungeon/AIDungeon around 9/12/19 and added a censor toggle around 11/12/19)
 >
->PolarManne/AIDungeon (uncensored, Tarumath was the same repo but a different collab) [7/12/19]
+>[PolarManne/AIDungeon](https://github.com/PolarManne/AIDungeon) (uncensored, Tarumath was the same repo but a different collab) [7/12/19]
 >
->WAUthethird/AIDungeon-Uncensored (second uncensored version) [10/12/19]
+>[WAUthethird/AIDungeon-Uncensored](https://github.com/WAUthethird/AIDungeon-Uncensored) (second uncensored version) [10/12/19]
 >
 >original Drive method stops working
 >
->Akababa/AIDungeon (censored) [10/12/19]
+>[Akababa/AIDungeon](https://github.com/Akababa/AIDungeon) (censored) [10/12/19]
 >
->Telain/AIDungeon and asazary/AIDungeon (uncensored) [10/12/19]
+>[Telain/AIDungeon](https://github.com/Telain/AIDungeon) and [asazary/AIDungeon](https://github.com/asazary/AIDungeon) (uncensored) [10/12/19]
 >
->aidungeon99999/AIDungeon-Uncensored (fork of WAUthethird, created because people were wary of the previous forks, then received temperature tweaks and eventually let you pick temp and top_k before starting) [11/12/19]
+>[aidungeon99999/AIDungeon-Uncensored](https://github.com/aidungeon99999/AIDungeon-Uncensored) (fork of WAUthethird, created because people were wary of the previous forks, then received temperature tweaks and eventually let you pick temp and top_k before starting) [11/12/19]
 >
->Sojournophile/AIDungeon-Uncensored (fork of aidungeon99999, to circumvent anon99999's drama whoring) [11/12/19]
+>[Sojournophile/AIDungeon-Uncensored](https://github.com/Sojournophile/AIDungeon-Uncensored) (fork of aidungeon99999, to circumvent anon99999's drama whoring) [11/12/19]
 >
->Tarumath/Thadunge2-Fork-Working-Colab (repo with Colab that let you play directly with thadunge2 fork) [12/12/19]
+>[Tarumath/Thadunge2-Fork-Working-Colab](https://github.com/Tarumath/Thadunge2-Fork-Working-Colab) (repo with Colab that let you play directly with thadunge2 fork) [12/12/19]
 
 ================================================================
 
@@ -30,7 +30,9 @@
 
 >[Kornilov1/Open CYOAI Project](https://github.com/Kornilov1/AI-Dungeon-2-Anons-modded-Versions-Colab) (Colab frontend that lets you use the different modded versions of the game, added a bunch of cells, guides and functionalities that makes the installing and playing experiences smother and easier) 
 >
->(After some false flagging attacks, the related GitHub account got flagged, i.e. not available to the public. But the account was successfully unflagged and a change of account name was put in place, but no files or repository got changed.) Current account: [VBPXKSMI/Open CYOAI Project](https://github.com/VBPXKSMI/Open-CYOAI-Project) [13/12/19] 
+>(After some false flagging attacks, the related GitHub account got flagged, i.e. not available to the public. But the account was successfully unflagged and a change of account name was put in place, but no files or repository got changed.) Current account: [VBPXKSMI/Open CYOAI Project](https://github.com/VBPXKSMI/Open-CYOAI-Project) [13/12/19]
+
+***
 
 >[thadunge2/AIDungeon](https://github.com/thadunge2/AIDungeon) (not a proper fork of vanilla, merged a bunch of mods and added new functions, see bellow and [this addon](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/Context-Variable-Addon) for changes) [12/12/19]
 
@@ -59,6 +61,8 @@ Changelog (as of writing this) of thadunge2 version:
 - Bad and naughty AIs get sent back to generate another response
 There might be an increase in hang timeouts as the AI's response gets rejected and it has to regenerate more.
 
+***
+
 >[CloverAnon/Clover-Edition](https://github.com/cloveranon/Clover-Edition) (not a proper fork of vanilla, more of a re-write of the game than a mod) [16/12/19]
 
 Changelog (as of writing this) of CloverAnon version:
@@ -73,5 +77,4 @@ Changelog (as of writing this) of CloverAnon version:
 
 ================================================================
 
-To access any of this GitHubs, you just have to add https://github.com/ (before any of those accounts) to get the link. 
 Remember that you can use the forks both for the Colab (online) and the Local (offline) versions, for instructions on how to do that: it's already included in the Colab version and for the Local one just go [here](https://github.com/VBPXKSMI/Open-CYOAI-Project/wiki/How-To-Install-AI-Dungeon-2-Locally-On-Windows-(Manual-and-Automatic-installations)) and read the instructions.
