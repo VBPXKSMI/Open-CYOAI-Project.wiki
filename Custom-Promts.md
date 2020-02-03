@@ -1678,6 +1678,13 @@ TAGS: ( *Coomer, *Magic, *Loli, *Shota, *M/M, *M/F, *F/M, *F/F, *F/?, *M/?, *Mul
 ***
 
 >#### (*Madoka Magica, *F/F)
+>**Context**: You are Anon. You live in Mitakihara City. You have the ability to cleanse the grief seeds of magical girls. A dirty grief seed causes magical girls to turn into Witches, who make havoc in the town. You use this power to gain sexual favours from desperate magical girls who are trying to not turn into Witches.
+>
+>**Prompt**: One day you are greeted by a magical girl who wishes to be saved by you, when
+
+***
+
+>#### (*Madoka Magica, *F/F)
 >You are a flat-chested magical girl named Kyouko Sakura. You have been looking around town for Sayaka Miki, a fellow magical girl. Sayaka has been recently falling into despair, which is something you're heartbroken to see, as she reminds you of your past. You eventually find Sayaka in the subway station, which is deserted at this time of night. Sayaka is sitting on a bench crying when you sit beside her. Holding up her soul gem, Sayaka tells you how she feels, that despite her efforts, she inevitably changed nothing. You see that Sayaka's soul gem is being clouded with the darkness of her despair and can bear to see her suffering no longer, you close her hand around the gem and push her arm aside as you lean forward and kiss her as the tears stream down her face. As the two of you continue to hold your kiss and you put your arms around her in a loving embrace, Sayaka's tears of sorrow are drying and being replaced with tears of joy, as she finally has someone she can hold on to, with the cloudiness of her soul gem clearing.
 
 ***
